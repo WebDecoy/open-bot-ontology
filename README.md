@@ -108,7 +108,7 @@ npm ci
 npm run validate
 ```
 
-Validation checks the schema and verification fields, replays recorded bot examples in match order, checks that ordinary-browser examples stay unmatched, and detects stale OWL files. Run `npm run build:owl` after a registry change. CI uses [ROBOT](https://robot.obolibrary.org/validate-profile.html) to check both exports against OWL 2 DL and compare their axioms.
+Validation checks the schema and verification fields, replays recorded bot examples in match order, checks that ordinary-browser examples stay unmatched, and detects stale OWL files. Run `npm run build:owl` after a registry change. CI checks both exports against OWL 2 DL, compares their axioms, and checks logical consistency and class satisfiability with HermiT through [ROBOT](https://robot.obolibrary.org/reason.html).
 
 To propose a new entry or correction, include the operator’s documentation, an example User-Agent, the trigger, and any documented verification method. See the [contribution guide](CONTRIBUTING.md).
 
@@ -117,5 +117,7 @@ To propose a new entry or correction, include the operator’s documentation, an
 The [registry and OWL exports](LICENSE-DATA) are **CC BY 4.0**. The [schema and scripts](LICENSE) are **MIT**.
 
 > Open Bot Ontology by WebDecoy · https://github.com/WebDecoy/open-bot-ontology
+
+For research or documentation, cite the exact release you used. See [CITATION.cff](CITATION.cff) for the current release citation.
 
 Maintained by [WebDecoy](https://webdecoy.com) from the registry it uses to classify traffic.

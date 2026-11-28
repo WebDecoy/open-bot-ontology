@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "If you use this ontology or registry, please cite the version you used."
+title: "Open Bot Ontology"
+type: dataset
+authors:
+  - name: "WebDecoy LLC"
+version: "0.1.0"
+date-released: "2026-11-28"
+license: CC-BY-4.0
+repository: https://github.com/WebDecoy/open-bot-ontology
+repository-artifact: https://github.com/WebDecoy/open-bot-ontology/releases/tag/v0.1.0
+abstract: >-
+  A registry and OWL 2 DL ontology of web crawlers, AI agents, and HTTP tools.
+  It describes operators, request triggers, User-Agent patterns, and published
+  verification methods.

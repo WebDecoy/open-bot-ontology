@@ -17,6 +17,7 @@ Regenerate both OWL exports with `npm run build:owl` after changing the source r
 Run `npm run validate` and commit both regenerated artifacts with the source change. When preparing a new
 tagged OWL release, update `ontology/VERSION` before exporting so the version IRI names the new release asset.
 Update the version, release date, and release URL in `CITATION.cff` for the same release.
+Set its `doi` when the new version has an archive DOI. Remove the prior version's DOI when preparing a release without one.
 
 We prefer the operator's own documentation over third-party directories. When a bot is undocumented we say so
 in its description rather than guess.

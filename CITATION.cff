@@ -6,6 +6,7 @@ authors:
   - name: "WebDecoy LLC"
 version: "0.1.1"
 date-released: "2026-11-28"
+doi: 10.5281/zenodo.24632890
 license: CC-BY-4.0
 repository: https://github.com/WebDecoy/open-bot-ontology
 repository-artifact: https://github.com/WebDecoy/open-bot-ontology/releases/tag/v0.1.1

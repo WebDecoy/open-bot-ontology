@@ -1,15 +1,16 @@
 <div align="center">
   <a href="https://webdecoy.com"><img src="assets/webdecoy-logo.png" width="88" height="88" alt="WebDecoy"></a>
   <h1>Open Bot Ontology</h1>
-  <p><strong>An open vocabulary for web crawlers, AI agents, and HTTP tools.</strong></p>
+  <p><strong>An open ontology for web crawlers, AI agents, and HTTP tools.</strong></p>
   <p>Look up who operates a bot, what makes it fetch a page, and how to verify its identity.</p>
   <p>
     <a href="https://github.com/WebDecoy/open-bot-ontology/actions/workflows/validate.yml"><img src="https://github.com/WebDecoy/open-bot-ontology/actions/workflows/validate.yml/badge.svg?branch=main" alt="Data validation status"></a>
+    <a href="ontology/open-bot-ontology.owl"><img src="https://img.shields.io/badge/ontology-OWL%202%20DL-b72e6b?style=flat-square" alt="OWL 2 DL ontology"></a>
     <a href="schema/ontology.schema.json"><img src="https://img.shields.io/badge/JSON%20Schema-2020--12-6b54a2?style=flat-square" alt="JSON Schema Draft 2020-12"></a>
     <a href="LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC%20BY%204.0-b72e6b?style=flat-square" alt="Data license CC BY 4.0"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-41485a?style=flat-square" alt="Code license MIT"></a>
   </p>
-  <p><a href="data/ontology.json">Browse the dataset</a> · <a href="schema/ontology.schema.json">Read the schema</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
+  <p><a href="ontology/open-bot-ontology.ttl">Turtle</a> · <a href="ontology/open-bot-ontology.owl">RDF/XML</a> · <a href="data/ontology.json">JSON registry</a> · <a href="schema/ontology.schema.json">JSON Schema</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 </div>
 
 ![Illustration of a central graphite node connected to four glass nodes](assets/ontology-hero.webp)
@@ -81,11 +82,24 @@ Use the trigger to understand what an access rule would affect. Restricting a sc
 | `reverse-dns` | Resolve the source IP to a hostname with a listed suffix, then confirm the hostname resolves back to the original IP. |
 | Empty `methods` | The registry has no published verification method for the claim. |
 
-## Formats and standards
+## OWL 2 ontology
 
-The current release is a JSON vocabulary validated against [JSON Schema Draft 2020-12](schema/ontology.schema.json). Formal [OWL 2](https://www.w3.org/TR/owl2-overview/) interchange would require an ontology serialization with IRIs and explicit classes, properties, and relationships. A graph export would also need explicit precedence to preserve the JSON array’s first-match behavior.
+The [OWL 2 DL](https://www.w3.org/TR/owl2-overview/) release is available as [Turtle](ontology/open-bot-ontology.ttl) and [RDF/XML](ontology/open-bot-ontology.owl). Both files describe the same graph. Open the RDF/XML file in Protégé or load either file into an RDF store. The [JSON registry](data/ontology.json) is the source for both exports and follows [JSON Schema Draft 2020-12](schema/ontology.schema.json).
 
-`schemaVersion` follows semver. A minor version can add fields or enum values. A major version can remove or rename them. Dataset changes are recorded by date in the [changelog](CHANGELOG.md).
+`Crawler` and `HttpTool` are disjoint subclasses of `Agent`. Each agent has a stable IRI ending in `#agent-<registry-id>` and links to individuals for its category, trigger, and published verification methods. A `hasPublishedVerification` value of `false` means the registry records zero methods for that agent. To match a User-Agent from the graph, lowercase it and pick the lowest `matchPriority` among agents with a matching `userAgentPattern` substring.
+
+```sparql
+PREFIX obo: <https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#>
+
+SELECT ?agent ?operator ?trigger ?method WHERE {
+  ?agent obo:registryId "chatgpt-user" ;
+         obo:operator ?operator ;
+         obo:trigger ?trigger .
+  OPTIONAL { ?agent obo:verificationMethod ?method }
+}
+```
+
+The ontology IRI is the unversioned RDF/XML URL on `main`. Its `owl:versionIRI` points to the RDF/XML asset for the corresponding [GitHub release](https://github.com/WebDecoy/open-bot-ontology/releases). OWL releases track [the ontology version](ontology/VERSION). The JSON registry’s `schemaVersion` tracks changes to the JSON format. See the [changelog](CHANGELOG.md) for dataset changes.
 
 ## Validate or contribute
 
@@ -94,13 +108,13 @@ npm ci
 npm run validate
 ```
 
-Validation checks the schema and verification fields, replays recorded bot examples in match order, and checks that ordinary-browser examples stay unmatched.
+Validation checks the schema and verification fields, replays recorded bot examples in match order, checks that ordinary-browser examples stay unmatched, and detects stale OWL files. Run `npm run build:owl` after a registry change. CI uses [ROBOT](https://robot.obolibrary.org/validate-profile.html) to check both exports against OWL 2 DL and compare their axioms.
 
 To propose a new entry or correction, include the operator’s documentation, an example User-Agent, the trigger, and any documented verification method. See the [contribution guide](CONTRIBUTING.md).
 
 ## License and attribution
 
-The [data](LICENSE-DATA) is **CC BY 4.0**. The [schema and scripts](LICENSE) are **MIT**.
+The [registry and OWL exports](LICENSE-DATA) are **CC BY 4.0**. The [schema and scripts](LICENSE) are **MIT**.
 
 > Open Bot Ontology by WebDecoy · https://github.com/WebDecoy/open-bot-ontology
 

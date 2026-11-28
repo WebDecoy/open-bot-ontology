@@ -19,3 +19,21 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run validate
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Validate OWL 2 DL exports
+        run: |
+          robot="$RUNNER_TEMP/robot.jar"
+          curl --fail --silent --show-error --location --retry 3 \
+            https://github.com/ontodev/robot/releases/download/v1.9.11/robot.jar --output "$robot"
+          echo "53cd275c8e4c0dad1fc2c1c34174876795cd7d6b6926e1444adcbb0cb3c7ab26  $robot" | sha256sum --check
+          for format in ttl owl; do
+            java -jar "$robot" validate-profile --profile DL --input "ontology/open-bot-ontology.$format"
+          done
+          comparison="$RUNNER_TEMP/owl-comparison.txt"
+          java -jar "$robot" diff --strict --left ontology/open-bot-ontology.ttl \
+            --right ontology/open-bot-ontology.owl --output "$comparison"
+          cat "$comparison"
+          grep --fixed-strings --line-regexp --quiet 'Ontologies are identical' "$comparison"

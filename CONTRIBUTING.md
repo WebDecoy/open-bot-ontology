@@ -13,5 +13,9 @@ To add a bot or correct one, open an issue or a pull request with:
 A pull request that edits `data/ontology.json` directly is fine as a way to show the change. We apply it to the
 registry, regenerate the file and credit you in the changelog.
 
+Regenerate both OWL exports with `npm run build:owl` after changing the source registry or ontology model.
+Run `npm run validate` and commit both regenerated artifacts with the source change. When preparing a new
+tagged OWL release, update `ontology/VERSION` before exporting so the version IRI names the new release asset.
+
 We prefer the operator's own documentation over third-party directories. When a bot is undocumented we say so
 in its description rather than guess.

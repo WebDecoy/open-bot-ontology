@@ -89,13 +89,13 @@ The [OWL 2 DL](https://www.w3.org/TR/owl2-overview/) release is available as [Tu
 `Crawler` and `HttpTool` are disjoint subclasses of `Agent`. Each agent has a stable IRI ending in `#agent-<registry-id>` and links to individuals for its category, trigger, and published verification methods. A `hasPublishedVerification` value of `false` means the registry records zero methods for that agent. To match a User-Agent from the graph, lowercase it and pick the lowest `matchPriority` among agents with a matching `userAgentPattern` substring.
 
 ```sparql
-PREFIX obo: <https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#>
+PREFIX obot: <https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#>
 
 SELECT ?agent ?operator ?trigger ?method WHERE {
-  ?agent obo:registryId "chatgpt-user" ;
-         obo:operator ?operator ;
-         obo:trigger ?trigger .
-  OPTIONAL { ?agent obo:verificationMethod ?method }
+  ?agent obot:registryId "chatgpt-user" ;
+         obot:operator ?operator ;
+         obot:trigger ?trigger .
+  OPTIONAL { ?agent obot:verificationMethod ?method }
 }
 ```
 
@@ -108,7 +108,7 @@ npm ci
 npm run validate
 ```
 
-Validation checks the schema and verification fields, replays recorded bot examples in match order, checks that ordinary-browser examples stay unmatched, and detects stale OWL files. Run `npm run build:owl` after a registry change. CI uses [ROBOT](https://robot.obolibrary.org/validate-profile.html) to check both exports against OWL 2 DL and compare their axioms.
+Validation checks the schema and verification fields, replays recorded bot examples in match order, checks that ordinary-browser examples stay unmatched, and detects stale OWL files. Run `npm run build:owl` after a registry change. CI checks both exports against OWL 2 DL, compares their axioms, and checks logical consistency and class satisfiability with HermiT through [ROBOT](https://robot.obolibrary.org/reason.html).
 
 To propose a new entry or correction, include the operator’s documentation, an example User-Agent, the trigger, and any documented verification method. See the [contribution guide](CONTRIBUTING.md).
 
@@ -117,5 +117,7 @@ To propose a new entry or correction, include the operator’s documentation, an
 The [registry and OWL exports](LICENSE-DATA) are **CC BY 4.0**. The [schema and scripts](LICENSE) are **MIT**.
 
 > Open Bot Ontology by WebDecoy · https://github.com/WebDecoy/open-bot-ontology
+
+For research or documentation, cite the exact release you used. See [CITATION.cff](CITATION.cff) for the current release citation.
 
 Maintained by [WebDecoy](https://webdecoy.com) from the registry it uses to classify traffic.

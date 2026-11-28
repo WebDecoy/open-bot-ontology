@@ -23,7 +23,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Validate OWL 2 DL exports
+      - name: Validate OWL 2 DL exports and check consistency
         run: |
           robot="$RUNNER_TEMP/robot.jar"
           curl --fail --silent --show-error --location --retry 3 \
@@ -37,3 +37,5 @@ jobs:
             --right ontology/open-bot-ontology.owl --output "$comparison"
           cat "$comparison"
           grep --fixed-strings --line-regexp --quiet 'Ontologies are identical' "$comparison"
+          java -jar "$robot" reason --reasoner HermiT --input ontology/open-bot-ontology.owl \
+            --output "$RUNNER_TEMP/open-bot-ontology-reasoned.owl"

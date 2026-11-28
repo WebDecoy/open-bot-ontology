@@ -14,7 +14,8 @@ const namespaces = {
   rdfs: 'http://www.w3.org/2000/01/rdf-schema#',
   owl: 'http://www.w3.org/2002/07/owl#',
   xsd: 'http://www.w3.org/2001/XMLSchema#',
-  dct: 'http://purl.org/dc/terms/'
+  dct: 'http://purl.org/dc/terms/',
+  vann: 'http://purl.org/vocab/vann/'
 }
 
 const iri = (value) => ({ value, resource: true })
@@ -33,14 +34,21 @@ subject(ontologyIRI, [
   ['rdfs:label', registry.name],
   ['rdfs:comment', schema.description],
   ['dct:creator', 'WebDecoy'],
+  ['dct:publisher', iri('https://webdecoy.com/')],
   ['dct:license', iri('https://creativecommons.org/licenses/by/4.0/')],
   ['dct:source', iri(registry.source)],
+  ['vann:preferredNamespacePrefix', 'obot'],
+  ['vann:preferredNamespaceUri', namespaces.obo],
   ['obo:registrySchemaVersion', registry.schemaVersion],
   ['obo:matchingRule', 'Lowercase the User-Agent and select the lowest matchPriority with a matching substring. An empty set of substrings never matches.'],
   ...registry.nonBotExamples.map((value) => ['obo:nonBotExample', value])
 ])
 
-for (const term of ['dct:creator', 'dct:license', 'dct:source', 'obo:registrySchemaVersion', 'obo:matchingRule', 'obo:nonBotExample']) {
+for (const term of [
+  'dct:creator', 'dct:publisher', 'dct:license', 'dct:source',
+  'vann:preferredNamespacePrefix', 'vann:preferredNamespaceUri',
+  'obo:registrySchemaVersion', 'obo:matchingRule', 'obo:nonBotExample'
+]) {
   subject(term, [['rdf:type', iri('owl:AnnotationProperty')]])
 }
 

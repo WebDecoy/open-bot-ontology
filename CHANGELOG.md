@@ -1,5 +1,10 @@
 # Changelog
 
+## OWL v0.1.1
+
+Added namespace and publisher metadata for vocabulary catalogs. The preferred prefix is `obot`.
+The namespace, term IRIs, and registry data stay the same as v0.1.0.
+
 ## 2026-11-28 (schema 0.1.0)
 
 OWL 2 DL v0.1.0 publishes the registry as [Turtle](ontology/open-bot-ontology.ttl) and

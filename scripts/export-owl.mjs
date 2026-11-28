@@ -9,7 +9,7 @@ if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error('Expected a semantic versi
 const ontologyIRI = 'https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl'
 const versionIRI = 'https://github.com/WebDecoy/open-bot-ontology/releases/download/v' + version + '/open-bot-ontology.owl'
 const namespaces = {
-  obo: ontologyIRI + '#',
+  obot: ontologyIRI + '#',
   rdf: 'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
   rdfs: 'http://www.w3.org/2000/01/rdf-schema#',
   owl: 'http://www.w3.org/2002/07/owl#',
@@ -19,7 +19,7 @@ const namespaces = {
 }
 
 const iri = (value) => ({ value, resource: true })
-const obo = (name) => iri('obo:' + name)
+const obot = (name) => iri('obot:' + name)
 const typed = (value, datatype) => ({ value: String(value), datatype })
 const statements = []
 
@@ -38,16 +38,16 @@ subject(ontologyIRI, [
   ['dct:license', iri('https://creativecommons.org/licenses/by/4.0/')],
   ['dct:source', iri(registry.source)],
   ['vann:preferredNamespacePrefix', 'obot'],
-  ['vann:preferredNamespaceUri', namespaces.obo],
-  ['obo:registrySchemaVersion', registry.schemaVersion],
-  ['obo:matchingRule', 'Lowercase the User-Agent and select the lowest matchPriority with a matching substring. An empty set of substrings never matches.'],
-  ...registry.nonBotExamples.map((value) => ['obo:nonBotExample', value])
+  ['vann:preferredNamespaceUri', namespaces.obot],
+  ['obot:registrySchemaVersion', registry.schemaVersion],
+  ['obot:matchingRule', 'Lowercase the User-Agent and select the lowest matchPriority with a matching substring. An empty set of substrings never matches.'],
+  ...registry.nonBotExamples.map((value) => ['obot:nonBotExample', value])
 ])
 
 for (const term of [
   'dct:creator', 'dct:publisher', 'dct:license', 'dct:source',
   'vann:preferredNamespacePrefix', 'vann:preferredNamespaceUri',
-  'obo:registrySchemaVersion', 'obo:matchingRule', 'obo:nonBotExample'
+  'obot:registrySchemaVersion', 'obot:matchingRule', 'obot:nonBotExample'
 ]) {
   subject(term, [['rdf:type', iri('owl:AnnotationProperty')]])
 }
@@ -64,12 +64,12 @@ const classes = {
 }
 
 for (const [id, [label, description]] of Object.entries(classes)) {
-  subject('obo:' + id, [
+  subject('obot:' + id, [
     ['rdf:type', iri('owl:Class')],
     ['rdfs:label', label],
     ['rdfs:comment', description],
-    ['rdfs:subClassOf', ['Crawler', 'HttpTool'].includes(id) ? obo('Agent') : undefined],
-    ['owl:disjointWith', id === 'Crawler' ? obo('HttpTool') : undefined]
+    ['rdfs:subClassOf', ['Crawler', 'HttpTool'].includes(id) ? obot('Agent') : undefined],
+    ['owl:disjointWith', id === 'Crawler' ? obot('HttpTool') : undefined]
   ])
 }
 
@@ -99,13 +99,13 @@ const dataProperties = {
 }
 
 for (const [properties, type, rangeNamespace] of [
-  [objectProperties, 'owl:ObjectProperty', 'obo:'],
+  [objectProperties, 'owl:ObjectProperty', 'obot:'],
   [dataProperties, 'owl:DatatypeProperty', 'xsd:']
 ]) {
   for (const [id, [domain, range, description]] of Object.entries(properties)) {
-    subject('obo:' + id, [
+    subject('obot:' + id, [
       ['rdf:type', iri(type)],
-      ['rdfs:domain', obo(domain)],
+      ['rdfs:domain', obot(domain)],
       ['rdfs:range', iri(rangeNamespace + range)],
       ['rdfs:comment', description]
     ])
@@ -113,9 +113,9 @@ for (const [properties, type, rangeNamespace] of [
 }
 
 function individual(id, type, facts) {
-  subject('obo:' + id, [
+  subject('obot:' + id, [
     ['rdf:type', iri('owl:NamedIndividual')],
-    ['rdf:type', obo(type)],
+    ['rdf:type', obot(type)],
     ...facts
   ])
 }
@@ -148,28 +148,28 @@ for (const [priority, agent] of registry.agents.entries()) {
   individual('agent-' + agent.id, type, [
     ['rdfs:label', agent.name],
     ['rdfs:comment', agent.description],
-    ['obo:registryId', agent.id],
-    ['obo:operator', agent.operator],
-    ['obo:documentationUrl', agent.docsUrl],
-    ['obo:category', obo('category-' + agent.category)],
-    ['obo:trigger', obo('trigger-' + agent.trigger)],
-    ['obo:robotsToken', agent.robotsToken],
-    ['obo:respectsRobots', typed(agent.respectsRobots, 'xsd:boolean')],
-    ['obo:addedOn', agent.addedOn],
-    ['obo:matchPriority', typed(priority, 'xsd:nonNegativeInteger')],
-    ['obo:hasPublishedVerification', typed(methods.length > 0, 'xsd:boolean')],
-    ['obo:signatureDirectory', signatureDirectory === undefined ? undefined : typed(signatureDirectory, 'xsd:anyURI')],
-    ...agent.userAgentPatterns.map((value) => ['obo:userAgentPattern', value]),
-    ...agent.examples.map((value) => ['obo:userAgentExample', value]),
-    ...methods.map((method) => ['obo:verificationMethod', obo('method-' + method)]),
-    ...reverseDnsSuffixes.map((value) => ['obo:reverseDnsSuffix', value]),
-    ...ipRanges.map((_, index) => ['obo:ipRangeSource', obo('ip-source-' + agent.id + '-' + (index + 1))])
+    ['obot:registryId', agent.id],
+    ['obot:operator', agent.operator],
+    ['obot:documentationUrl', agent.docsUrl],
+    ['obot:category', obot('category-' + agent.category)],
+    ['obot:trigger', obot('trigger-' + agent.trigger)],
+    ['obot:robotsToken', agent.robotsToken],
+    ['obot:respectsRobots', typed(agent.respectsRobots, 'xsd:boolean')],
+    ['obot:addedOn', agent.addedOn],
+    ['obot:matchPriority', typed(priority, 'xsd:nonNegativeInteger')],
+    ['obot:hasPublishedVerification', typed(methods.length > 0, 'xsd:boolean')],
+    ['obot:signatureDirectory', signatureDirectory === undefined ? undefined : typed(signatureDirectory, 'xsd:anyURI')],
+    ...agent.userAgentPatterns.map((value) => ['obot:userAgentPattern', value]),
+    ...agent.examples.map((value) => ['obot:userAgentExample', value]),
+    ...methods.map((method) => ['obot:verificationMethod', obot('method-' + method)]),
+    ...reverseDnsSuffixes.map((value) => ['obot:reverseDnsSuffix', value]),
+    ...ipRanges.map((_, index) => ['obot:ipRangeSource', obot('ip-source-' + agent.id + '-' + (index + 1))])
   ])
   for (const [index, range] of ipRanges.entries()) {
     individual('ip-source-' + agent.id + '-' + (index + 1), 'IpRangeSource', [
-      ['obo:ipRangeUrl', typed(range.url, 'xsd:anyURI')],
-      ['obo:ipRangeFormat', obo('ip-format-' + range.format)],
-      ...(range.moreUrls ?? []).map((value) => ['obo:additionalIpRangeUrl', typed(value, 'xsd:anyURI')])
+      ['obot:ipRangeUrl', typed(range.url, 'xsd:anyURI')],
+      ['obot:ipRangeFormat', obot('ip-format-' + range.format)],
+      ...(range.moreUrls ?? []).map((value) => ['obot:additionalIpRangeUrl', typed(value, 'xsd:anyURI')])
     ])
   }
 }

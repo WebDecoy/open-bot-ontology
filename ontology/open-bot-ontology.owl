@@ -6,16 +6,20 @@
   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
   xmlns:owl="http://www.w3.org/2002/07/owl#"
   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-  xmlns:dct="http://purl.org/dc/terms/">
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:vann="http://purl.org/vocab/vann/">
   <rdf:Description rdf:about="https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology" />
-    <owl:versionIRI rdf:resource="https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.1.0/open-bot-ontology.owl" />
-    <owl:versionInfo>0.1.0</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.1.1/open-bot-ontology.owl" />
+    <owl:versionInfo>0.1.1</owl:versionInfo>
     <rdfs:label>Open Bot Ontology</rdfs:label>
     <rdfs:comment>Definitions of known bots, crawlers, AI agents and HTTP tools: who operates them, why they fetch, what causes a fetch, how they identify themselves and how a claim to be one can be verified. Definitions only: no traffic measurements.</rdfs:comment>
     <dct:creator>WebDecoy</dct:creator>
+    <dct:publisher rdf:resource="https://webdecoy.com/" />
     <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/" />
     <dct:source rdf:resource="https://github.com/WebDecoy/open-bot-ontology" />
+    <vann:preferredNamespacePrefix>obot</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#</vann:preferredNamespaceUri>
     <obo:registrySchemaVersion>0.1.0</obo:registrySchemaVersion>
     <obo:matchingRule>Lowercase the User-Agent and select the lowest matchPriority with a matching substring. An empty set of substrings never matches.</obo:matchingRule>
     <obo:nonBotExample>Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GoogleWv/1.0 (WKWebView) GeminiiOS/1.2026.4570305</obo:nonBotExample>
@@ -28,11 +32,23 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
   </rdf:Description>
 
+  <rdf:Description rdf:about="http://purl.org/dc/terms/publisher">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
+  </rdf:Description>
+
   <rdf:Description rdf:about="http://purl.org/dc/terms/license">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
   </rdf:Description>
 
   <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty" />
   </rdf:Description>
 

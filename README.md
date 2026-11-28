@@ -89,13 +89,13 @@ The [OWL 2 DL](https://www.w3.org/TR/owl2-overview/) release is available as [Tu
 `Crawler` and `HttpTool` are disjoint subclasses of `Agent`. Each agent has a stable IRI ending in `#agent-<registry-id>` and links to individuals for its category, trigger, and published verification methods. A `hasPublishedVerification` value of `false` means the registry records zero methods for that agent. To match a User-Agent from the graph, lowercase it and pick the lowest `matchPriority` among agents with a matching `userAgentPattern` substring.
 
 ```sparql
-PREFIX obo: <https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#>
+PREFIX obot: <https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#>
 
 SELECT ?agent ?operator ?trigger ?method WHERE {
-  ?agent obo:registryId "chatgpt-user" ;
-         obo:operator ?operator ;
-         obo:trigger ?trigger .
-  OPTIONAL { ?agent obo:verificationMethod ?method }
+  ?agent obot:registryId "chatgpt-user" ;
+         obot:operator ?operator ;
+         obot:trigger ?trigger .
+  OPTIONAL { ?agent obot:verificationMethod ?method }
 }
 ```
 

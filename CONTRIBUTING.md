@@ -1,0 +1,17 @@
+# Contributing
+
+`data/ontology.json` is generated from the bot registry WebDecoy uses in production, so the dataset and the
+product never disagree. That means the file is not edited by hand here.
+
+To add a bot or correct one, open an issue or a pull request with:
+
+- The bot's name and an example User-Agent string.
+- The operator, and a link to the operator's own documentation if it has any.
+- What it is for and what causes it to fetch (see the trigger table in the README).
+- How to verify it, if the operator publishes IP ranges or reverse DNS hostnames.
+
+A pull request that edits `data/ontology.json` directly is fine as a way to show the change. We apply it to the
+registry, regenerate the file and credit you in the changelog.
+
+We prefer the operator's own documentation over third-party directories. When a bot is undocumented we say so
+in its description rather than guess.

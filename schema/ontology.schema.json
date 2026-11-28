@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/schema/ontology.schema.json",
+  "title": "Open Bot Ontology",
+  "description": "Definitions of known bots, crawlers, AI agents and HTTP tools: who operates them, why they fetch, what causes a fetch, how they identify themselves and how a claim to be one can be verified. Definitions only: no traffic measurements.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schemaVersion",
+    "name",
+    "license",
+    "source",
+    "matchSemantics",
+    "triggers",
+    "categories",
+    "agents",
+    "nonBotExamples"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "matchSemantics": {
+      "type": "string"
+    },
+    "triggers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/trigger"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/category"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "agents": {
+      "description": "In match order: take the first agent with a pattern that is a substring of the lower-cased User-Agent.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/agent"
+      }
+    },
+    "nonBotExamples": {
+      "type": "array",
+      "description": "User-Agents of people. A correct matcher matches none of them.",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "trigger": {
+      "description": "What causes a fetch. autonomous: the operator's own schedule. user: a person's action. configured: a job someone set up, usually a customer of the operator. varies: software anyone can run.",
+      "enum": [
+        "autonomous",
+        "user",
+        "configured",
+        "varies"
+      ]
+    },
+    "category": {
+      "enum": [
+        "training_crawler",
+        "ai_search_crawler",
+        "ai_agent",
+        "ai_assistant",
+        "search_crawler",
+        "seo_crawler",
+        "security_scanner",
+        "generic_scraper",
+        "archiver",
+        "fetcher",
+        "monitoring",
+        "headless_browser",
+        "feed_reader",
+        "commercial_scraper",
+        "none"
+      ]
+    },
+    "agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "operator",
+        "description",
+        "category",
+        "trigger",
+        "kind",
+        "respectsRobots",
+        "userAgentPatterns",
+        "verification",
+        "examples",
+        "addedOn"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operator": {
+          "type": "string",
+          "description": "The organization that runs it. \"Unknown\" when undocumented; \"Open Source\" for software anyone can run."
+        },
+        "description": {
+          "type": "string"
+        },
+        "docsUrl": {
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "trigger": {
+          "$ref": "#/$defs/trigger"
+        },
+        "kind": {
+          "enum": [
+            "crawler",
+            "tool"
+          ],
+          "description": "tool: an HTTP library, CLI or automation framework rather than a crawler with an operator behind it."
+        },
+        "robotsToken": {
+          "type": "string",
+          "description": "The token to use in a robots.txt User-agent line."
+        },
+        "respectsRobots": {
+          "type": "boolean",
+          "description": "Whether the operator says it honors robots.txt."
+        },
+        "userAgentPatterns": {
+          "type": "array",
+          "description": "Lower-case substrings matched against the lower-cased User-Agent. Empty for a placeholder with no published User-Agent.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "verification": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "methods"
+          ],
+          "properties": {
+            "methods": {
+              "type": "array",
+              "description": "Empty when there is no published way to prove a request came from this operator.",
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "ip-ranges",
+                  "asn",
+                  "reverse-dns",
+                  "web-bot-auth"
+                ]
+              }
+            },
+            "ipRanges": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "url",
+                  "format"
+                ],
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "moreUrls": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  },
+                  "format": {
+                    "enum": [
+                      "prefix-list",
+                      "asn",
+                      "plain",
+                      "datadog"
+                    ]
+                  }
+                }
+              }
+            },
+            "reverseDnsSuffixes": {
+              "type": "array",
+              "description": "Forward-confirmed reverse DNS: the PTR hostname must end in one of these, and must resolve back to the source address.",
+              "items": {
+                "type": "string"
+              }
+            },
+            "signatureDirectory": {
+              "type": "string",
+              "pattern": "^https://[^/]+$",
+              "description": "Web Bot Auth: the origin serving the operator's signing keys at /.well-known/http-message-signatures-directory. A request signed by one of those keys, with Signature-Agent naming this origin, came from the operator."
+            }
+          }
+        },
+        "examples": {
+          "type": "array",
+          "description": "Real User-Agents that must classify as this agent under the match rule.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "addedOn": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "When the agent entered the dataset."
+        }
+      }
+    }
+  }
+}

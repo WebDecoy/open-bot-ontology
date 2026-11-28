@@ -4,6 +4,7 @@
 import { readFileSync } from 'node:fs'
 import Ajv2020 from 'ajv/dist/2020.js'
 import addFormats from 'ajv-formats'
+import { matchUserAgent } from '../lib/match-user-agent.js'
 
 const schema = JSON.parse(readFileSync(new URL('../schema/ontology.schema.json', import.meta.url)))
 const data = JSON.parse(readFileSync(new URL('../data/ontology.json', import.meta.url)))
@@ -31,10 +32,7 @@ for (const a of data.agents ?? []) {
 
 // Replay every example through the documented match rule: first agent in list
 // order with a pattern that is a substring of the lower-cased User-Agent.
-const match = (ua) => {
-  const l = ua.toLowerCase()
-  return (data.agents ?? []).find((a) => a.userAgentPatterns.some((p) => l.includes(p)))?.id
-}
+const match = (ua) => matchUserAgent(data.agents ?? [], ua)?.id
 for (const a of data.agents ?? []) {
   for (const ua of a.examples ?? []) {
     const got = match(ua)

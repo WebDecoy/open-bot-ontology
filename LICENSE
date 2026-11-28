@@ -2,8 +2,8 @@ MIT License
 
 Copyright (c) 2026 WebDecoy LLC
 
-This license covers the code in this repository (the scripts and the JSON
-Schema). The registry in data/ and the OWL exports in ontology/ are licensed
+This license covers the code and JSON Schema in this repository. The registry
+in data/ and the OWL exports in ontology/ are licensed
 under CC BY 4.0. See LICENSE-DATA.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

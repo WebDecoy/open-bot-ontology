@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Look up a web crawler or AI agent by User-Agent and see its operator, request trigger, and published verification methods.">
+  <meta name="color-scheme" content="dark">
+  <title>Bot User-Agent Lookup · Open Bot Ontology</title>
+  <link rel="icon" href="../assets/webdecoy-logo.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://github.com/WebDecoy/open-bot-ontology">
+        <img src="../assets/webdecoy-logo.png" width="38" height="38" alt="">
+        <span>Open Bot Ontology</span>
+      </a>
+      <nav aria-label="Project links">
+        <a href="https://github.com/WebDecoy/open-bot-ontology">GitHub</a>
+        <a href="https://doi.org/10.5281/zenodo.24632890">Cite dataset</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <h1 id="page-title">What bot is this?</h1>
+        <p>Paste a User-Agent to see the identity it claims, what triggers its requests, and how to verify it.</p>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <section class="panel query" aria-labelledby="lookup-title">
+        <h2 id="lookup-title">Look up a request</h2>
+        <form id="lookup">
+          <label for="user-agent">User-Agent</label>
+          <textarea id="user-agent" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="e.g. GPTBot/1.2"></textarea>
+          <div class="form-actions">
+            <button class="primary" id="lookup-button" type="submit" disabled>Look up</button>
+            <span id="registry-status" role="status">Loading the registry…</span>
+            <button class="inline" id="retry" type="button" hidden>Retry</button>
+          </div>
+        </form>
+        <p class="privacy">The lookup runs in your browser.</p>
+      </section>
+
+      <section class="panel results" aria-labelledby="results-title">
+        <h2 id="results-title">Lookup result</h2>
+        <div id="result" tabindex="-1" aria-live="polite" aria-atomic="true">
+          <p class="muted">Choose an example or enter a User-Agent.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="comparison" aria-labelledby="comparison-title">
+      <div class="comparison-head">
+        <h2 id="comparison-title">One operator, different reasons to fetch</h2>
+        <p>Select an example to see its full record.</p>
+      </div>
+      <div id="examples" class="example-list"></div>
+    </section>
+
+    <footer>
+      <a href="https://github.com/WebDecoy/open-bot-ontology/releases">Download OWL and Turtle</a>
+      <a href="https://github.com/WebDecoy/open-bot-ontology/blob/main/data/ontology.json">Browse the JSON registry</a>
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+    </footer>
+    <noscript><p>This lookup requires JavaScript. You can browse the JSON registry using the link above.</p></noscript>
+  </main>
+</body>
+</html>

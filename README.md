@@ -29,22 +29,18 @@ The [registry](data/ontology.json) contains definitions and example User-Agents.
 
 ## Try it
 
+The [browser lookup source](demo/) uses the registry to compare request triggers and published verification evidence. To run it locally, serve this repository over HTTP with `python3 -m http.server 8080 --bind 127.0.0.1`, then open `http://localhost:8080/demo/`.
+
 Run this from the repository root with Node.js. The example matches a User-Agent and prints the candidate’s identity, trigger, and verification methods.
 
 ```bash
 node --input-type=module <<'JS'
 import { readFileSync } from 'node:fs'
+import { matchUserAgent } from './lib/match-user-agent.js'
 
 const { agents } = JSON.parse(readFileSync('data/ontology.json', 'utf8'))
 
-function matchAgent(userAgent = '') {
-  const normalized = userAgent.toLowerCase()
-  return agents.find((agent) =>
-    agent.userAgentPatterns.some((pattern) => normalized.includes(pattern))
-  )
-}
-
-const { id, operator, category, trigger, verification } = matchAgent('ChatGPT-User/1.0')
+const { id, operator, category, trigger, verification } = matchUserAgent(agents, 'ChatGPT-User/1.0')
 console.log(JSON.stringify({ id, operator, category, trigger, verifyWith: verification.methods }, null, 2))
 JS
 ```
@@ -114,7 +110,7 @@ To propose a new entry or correction, include the operator’s documentation, an
 
 ## License and attribution
 
-The [registry and OWL exports](LICENSE-DATA) are **CC BY 4.0**. The [schema and scripts](LICENSE) are **MIT**.
+The [registry and OWL exports](LICENSE-DATA) are **CC BY 4.0**. The [code and schema](LICENSE) are **MIT**.
 
 > Open Bot Ontology by WebDecoy · https://github.com/WebDecoy/open-bot-ontology
 

@@ -9,8 +9,8 @@
 
 <https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl>
     rdf:type owl:Ontology ;
-    owl:versionIRI <https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.1.1/open-bot-ontology.owl> ;
-    owl:versionInfo "0.1.1" ;
+    owl:versionIRI <https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.1.2/open-bot-ontology.owl> ;
+    owl:versionInfo "0.1.2" ;
     rdfs:label "Open Bot Ontology" ;
     rdfs:comment "Definitions of known bots, crawlers, AI agents and HTTP tools: who operates them, why they fetch, what causes a fetch, how they identify themselves and how a claim to be one can be verified. Definitions only: no traffic measurements." ;
     dct:creator "WebDecoy" ;

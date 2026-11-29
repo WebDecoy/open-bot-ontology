@@ -10,8 +10,8 @@
   xmlns:vann="http://purl.org/vocab/vann/">
   <rdf:Description rdf:about="https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology" />
-    <owl:versionIRI rdf:resource="https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.1.1/open-bot-ontology.owl" />
-    <owl:versionInfo>0.1.1</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.1.2/open-bot-ontology.owl" />
+    <owl:versionInfo>0.1.2</owl:versionInfo>
     <rdfs:label>Open Bot Ontology</rdfs:label>
     <rdfs:comment>Definitions of known bots, crawlers, AI agents and HTTP tools: who operates them, why they fetch, what causes a fetch, how they identify themselves and how a claim to be one can be verified. Definitions only: no traffic measurements.</rdfs:comment>
     <dct:creator>WebDecoy</dct:creator>

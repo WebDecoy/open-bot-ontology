@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## OWL v0.1.2 (2026-11-29)
 
 Three User-Agent patterns matched people's in-app browsers, so they were narrowed:
 

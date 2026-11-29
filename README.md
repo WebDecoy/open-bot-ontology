@@ -61,6 +61,11 @@ JS
 
 Keep the records in dataset order. The first matching substring wins. For example, `applebot-extended` precedes `applebot` so its more specific pattern can match first. A match identifies a candidate. Verify the request using the evidence available for that operator.
 
+## Runnable examples
+
+- [Astro SSR regression test](examples/astro-crawler-regression/) replays browser and crawler fixtures against the built server.
+- [RDFLib coverage query](examples/rdflib-verification/) counts agents with published verification methods recorded in the OWL graph.
+
 ## Why the trigger matters
 
 | Trigger | What causes a fetch | Examples |

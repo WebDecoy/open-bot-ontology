@@ -118,6 +118,6 @@ The [registry and OWL exports](LICENSE-DATA) are **CC BY 4.0**. The [schema and 
 
 > Open Bot Ontology by WebDecoy · https://github.com/WebDecoy/open-bot-ontology
 
-For research or documentation, cite the exact release you used. The v0.1.1 dataset is archived on [Zenodo](https://doi.org/10.5281/zenodo.24632890). See [CITATION.cff](CITATION.cff) for the current release citation.
+For research or documentation, cite the exact release you used. The v0.1.2 dataset is archived on [Zenodo](https://doi.org/10.5281/zenodo.24642141). See [CITATION.cff](CITATION.cff) for the current release citation.
 
 Maintained by [WebDecoy](https://webdecoy.com) from the registry it uses to classify traffic.

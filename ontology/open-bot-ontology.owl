@@ -10,8 +10,8 @@
   xmlns:vann="http://purl.org/vocab/vann/">
   <rdf:Description rdf:about="https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology" />
-    <owl:versionIRI rdf:resource="https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.1.1/open-bot-ontology.owl" />
-    <owl:versionInfo>0.1.1</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.1.2/open-bot-ontology.owl" />
+    <owl:versionInfo>0.1.2</owl:versionInfo>
     <rdfs:label>Open Bot Ontology</rdfs:label>
     <rdfs:comment>Definitions of known bots, crawlers, AI agents and HTTP tools: who operates them, why they fetch, what causes a fetch, how they identify themselves and how a claim to be one can be verified. Definitions only: no traffic measurements.</rdfs:comment>
     <dct:creator>WebDecoy</dct:creator>
@@ -23,6 +23,12 @@
     <obot:registrySchemaVersion>0.1.0</obot:registrySchemaVersion>
     <obot:matchingRule>Lowercase the User-Agent and select the lowest matchPriority with a matching substring. An empty set of substrings never matches.</obot:matchingRule>
     <obot:nonBotExample>Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 GoogleWv/1.0 (WKWebView) GeminiiOS/1.2026.4570305</obot:nonBotExample>
+    <obot:nonBotExample>Mozilla/5.0 (Linux; Android 14; 22101316UG Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.31 Mobile Safari/537.36 Instagram 454.0.0.54.77 Android (34/14; 440dpi; 1080x2400; Xiaomi/Redmi; 22101316UG; rubypro; mt6877; fr_FR; 1105698611; IABMV/1) NV/501</obot:nonBotExample>
+    <obot:nonBotExample>Mozilla/5.0 (Linux; Android 14; 22101316G Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36 Barcelona 453.0.0.56.79 Android (34/14; 461dpi; 1080x2400; Xiaomi/Redmi; 22101316G; ruby; mt6877; fr_FR; 1100454971)</obot:nonBotExample>
+    <obot:nonBotExample>Mozilla/5.0 (iPhone; CPU iPhone OS 18_3_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Mobile/15E148 Safari/605.1 NAVER(inapp; search; 2000; 12.12.50)</obot:nonBotExample>
+    <obot:nonBotExample>Mozilla/5.0 (Linux; Android 10; SM-A205F; Build/QP1A.190711.020; ) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/129.0.6668.71 Mobile Safari/537.36 NAVER(inapp; search; 2000; 12.14.45)</obot:nonBotExample>
+    <obot:nonBotExample>Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Mobile Safari/537.36 (Ecosia android@152.0.0.0)</obot:nonBotExample>
+    <obot:nonBotExample>Mozilla/5.0 (iPhone; CPU iPhone OS 26_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.7.1 Mobile/15E148 Safari/604.1 (Ecosia ios@12.7.1.3487)</obot:nonBotExample>
     <obot:nonBotExample>Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36</obot:nonBotExample>
     <obot:nonBotExample>Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1</obot:nonBotExample>
     <obot:nonBotExample>Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0</obot:nonBotExample>
@@ -3015,8 +3021,9 @@
     <obot:matchPriority rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">130</obot:matchPriority>
     <obot:hasPublishedVerification rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</obot:hasPublishedVerification>
     <obot:signatureDirectory rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://bot.naver.com</obot:signatureDirectory>
-    <obot:userAgentPattern>naver</obot:userAgentPattern>
-    <obot:userAgentPattern>yeti</obot:userAgentPattern>
+    <obot:userAgentPattern>yeti/</obot:userAgentPattern>
+    <obot:userAgentPattern>naverbot</obot:userAgentPattern>
+    <obot:userAgentExample>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Yeti/1.1; +https://naver.me/spd) Chrome/153.0.0.0 Safari/537.36</obot:userAgentExample>
     <obot:verificationMethod rdf:resource="https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#method-web-bot-auth" />
   </rdf:Description>
 
@@ -3053,7 +3060,6 @@
     <obot:addedOn>2026-01-13</obot:addedOn>
     <obot:matchPriority rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">132</obot:matchPriority>
     <obot:hasPublishedVerification rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</obot:hasPublishedVerification>
-    <obot:userAgentPattern>ecosia</obot:userAgentPattern>
   </rdf:Description>
 
   <rdf:Description rdf:about="https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#agent-mojeek">
@@ -4796,7 +4802,7 @@
     <obot:addedOn>2026-01-13</obot:addedOn>
     <obot:matchPriority rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">227</obot:matchPriority>
     <obot:hasPublishedVerification rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</obot:hasPublishedVerification>
-    <obot:userAgentPattern>ruby</obot:userAgentPattern>
+    <obot:userAgentPattern>ruby/</obot:userAgentPattern>
   </rdf:Description>
 
   <rdf:Description rdf:about="https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#agent-faraday">

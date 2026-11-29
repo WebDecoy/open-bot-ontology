@@ -1,5 +1,17 @@
 # Changelog
 
+## OWL v0.1.2 (2026-11-29)
+
+Three User-Agent patterns matched people's in-app browsers, so they were narrowed:
+
+- **Naver** matched the NAVER app's in-app browser. It now matches the Yeti crawler (`yeti/`) and `naverbot`.
+- **Ecosia** matched the Ecosia browser. No Ecosia crawler User-Agent is documented, so the entry has no pattern.
+- **Ruby** matched Redmi Note 12 Pro phones, whose device codenames are `ruby` and `rubypro`. It now matches `ruby/`.
+  The bare `Ruby` User-Agent sent by Net::HTTP is no longer matched, because a substring cannot match it without
+  also matching the phones.
+
+Real User-Agents from each in-app browser are in `nonBotExamples`, and Naver has a Yeti example.
+
 ## OWL v0.1.1
 
 Added namespace and publisher metadata for vocabulary catalogs. The preferred prefix is `obot`.

@@ -102,6 +102,48 @@
   ],
   "agents": [
     {
+      "id": "prompsitcrawler",
+      "name": "PrompsitCrawler",
+      "operator": "Prompsit Language Engineering",
+      "description": "Collects web text for Prompsit's machine translation and language models",
+      "docsUrl": "https://www.prompsit.com",
+      "category": "training_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "PrompsitCrawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "prompsitcrawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "trainingdatafoundationbot",
+      "name": "TrainingDataFoundationBot",
+      "operator": "Training Data Foundation",
+      "description": "Builds a public catalog of files for AI training data, published as a Hugging Face dataset. It says it keeps page metadata only, not page text",
+      "docsUrl": "https://huggingface.co/datasets/Battam/training-data-foundation",
+      "category": "training_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "TrainingDataFoundationBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "trainingdatafoundationbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "TrainingDataFoundationBot/1.0 (+https://huggingface.co/datasets/Battam/training-data-foundation/discussions; page metadata for an index of public files, no page body kept)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
       "id": "hunyuan",
       "name": "Hunyuan",
       "operator": "Unknown",
@@ -1045,6 +1087,126 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "eurekasearchbot",
+      "name": "EurekaSearchBot",
+      "operator": "Logicance",
+      "description": "Indexes pages for EurekaGPT, a European AI search assistant",
+      "docsUrl": "https://eurekagpt.eu/bot",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "EurekaSearchBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "eurekasearchbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "borderxbot",
+      "name": "BorderxBot",
+      "operator": "Borderx Lab",
+      "description": "Crawler for Nubestore AI, Borderx Lab's AI shopping product",
+      "docsUrl": "https://www.nubestore.ai/borderxbot.html",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "BorderxBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "borderxbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "qualifiedbot",
+      "name": "QualifiedBot",
+      "operator": "Qualified",
+      "description": "Reads a Qualified customer's own website so its AI sales agent can answer visitors' questions",
+      "docsUrl": "https://www.qualified.com/legal/qualified-crawler-user-agent",
+      "category": "ai_search_crawler",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "QualifiedBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "qualifiedbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "navubot",
+      "name": "NavuBot",
+      "operator": "Navu",
+      "description": "Reads a Navu customer's website for Navu's AI website assistant",
+      "docsUrl": "https://navu.co",
+      "category": "ai_search_crawler",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "NavuBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "navubot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "karlacrawler",
+      "name": "KarlaCrawler",
+      "operator": "Karla",
+      "description": "Reads a Karla customer's store so its AI customer-service agent can answer shoppers",
+      "docsUrl": "https://getkarla.ai/en/about-our-bot",
+      "category": "ai_search_crawler",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "KarlaCrawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "karlacrawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "chathivecrawler",
+      "name": "ChathiveCrawler",
+      "operator": "Chathive",
+      "description": "Reads a Chathive customer's website to train its AI chatbot on that site",
+      "docsUrl": "https://chathive.app",
+      "category": "ai_search_crawler",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "ChathiveCrawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "chathivecrawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
       "id": "generalretrievalbot",
       "name": "GeneralRetrievalBot",
       "operator": "General Retrieval",
@@ -1970,6 +2132,45 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "devin",
+      "name": "Devin",
+      "operator": "Cognition",
+      "description": "Devin, Cognition's AI software engineer, browsing a page while working on a task",
+      "docsUrl": "https://devin.ai",
+      "category": "ai_agent",
+      "trigger": "user",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "devin/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "echoboxbot",
+      "name": "EchoboxBot",
+      "operator": "Echobox",
+      "description": "Reads a publisher's articles so Echobox's AI can write and schedule their social posts",
+      "docsUrl": "https://www.echobox.com",
+      "category": "ai_agent",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "EchoboxBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "echoboxbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
       "id": "operator",
       "name": "Operator",
       "operator": "OpenAI",
@@ -2571,6 +2772,214 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "seekportbot",
+      "name": "SeekportBot",
+      "operator": "Seekport",
+      "description": "Crawler for the Seekport search engine",
+      "docsUrl": "https://bot.seekport.com",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SeekportBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "seekportbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "marginalia",
+      "name": "Marginalia Search",
+      "operator": "Marginalia",
+      "description": "Crawler for Marginalia, an independent search engine for small, non-commercial sites",
+      "docsUrl": "https://search.marginalia.nu",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "search.marginalia.nu",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "search.marginalia.nu"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "freespokecrawler",
+      "name": "FreespokeCrawler",
+      "operator": "Freespoke",
+      "description": "Crawler for the Freespoke search engine",
+      "docsUrl": "https://crawler.freespoke.com",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "FreespokeCrawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "freespokecrawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "algolia-crawler",
+      "name": "Algolia Crawler",
+      "operator": "Algolia",
+      "description": "Indexes a site for that site's own Algolia search",
+      "docsUrl": "https://www.algolia.com/doc/tools/crawler/getting-started/overview/",
+      "category": "search_crawler",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "Algolia Crawler",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "algolia crawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "coveobot",
+      "name": "Coveobot",
+      "operator": "Coveo",
+      "description": "Indexes a site for that site's own Coveo search",
+      "docsUrl": "http://www.coveo.com/bot.html",
+      "category": "search_crawler",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "Coveobot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "coveobot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "addsearchbot",
+      "name": "AddSearchBot",
+      "operator": "AddSearch",
+      "description": "Indexes a site for that site's own AddSearch search",
+      "docsUrl": "https://www.addsearch.com/bot/",
+      "category": "search_crawler",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "AddSearchBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "addsearchbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "epochal-search",
+      "name": "Epochal-Search",
+      "operator": "Epochal",
+      "description": "Search crawler from Epochal. Its crawler page could not be read, so its robots.txt handling is unconfirmed",
+      "docsUrl": "https://crawler.epochal.com",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Epochal-Search",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "epochal-search"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 (compatible; Epochal-Search/1.0; +https://crawler.epochal.com)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "mwmbl-crawler",
+      "name": "Mwmbl",
+      "operator": "Mwmbl",
+      "description": "Crawler for Mwmbl, a non-profit, open-source web search engine",
+      "docsUrl": "https://github.com/mwmbl/mwmbl",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "mwmbl-crawler",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "mwmbl-crawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "mwmbl-crawler/2.0.11 (https://github.com/mwmbl/mwmbl/ contact seacradle@tuta.com)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "t2bot",
+      "name": "T2Bot",
+      "operator": "T2 Industries",
+      "description": "Builds T2 Industries' search index and data products. Its operator says the data is not used to train AI models and publishes its crawler IPs",
+      "docsUrl": "https://t2ind.com/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "T2Bot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "t2bot/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; T2Bot/1.0; +https://t2ind.com/bot)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "loadedbot",
+      "name": "LoadedBot",
+      "operator": "Loaded",
+      "description": "Builds the independent index behind Loaded Search and crawls only from published IP addresses",
+      "docsUrl": "https://loaded.ai/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "LoadedBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "loadedbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; LoadedBot/1.0; +https://loaded.ai/bot)"
+      ],
+      "addedOn": "2026-12-01"
     },
     {
       "id": "jambot",
@@ -3396,6 +3805,132 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "blexbot",
+      "name": "BLEXBot",
+      "operator": "WebMeUp",
+      "description": "Backlink crawler for WebMeUp's SEO data",
+      "docsUrl": "http://webmeup-crawler.com/",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "BLEXBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "blexbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "seobilitybot",
+      "name": "SeobilityBot",
+      "operator": "Seobility",
+      "description": "Crawler for Seobility's SEO audits and backlink checks",
+      "docsUrl": "https://www.seobility.net/sites/bot.html",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SeobilityBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "seobilitybot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "siteimprove",
+      "name": "Siteimprove",
+      "operator": "Siteimprove",
+      "description": "Audits a Siteimprove customer's site for quality, accessibility and SEO",
+      "docsUrl": "https://www.siteimprove.com",
+      "category": "seo_crawler",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "SiteCheck-sitecrawl",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "sitecheck-sitecrawl"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "screpybot",
+      "name": "ScrepyBot",
+      "operator": "Screpy",
+      "description": "Crawler for Screpy's SEO and site audits",
+      "docsUrl": "https://screpy.com/bot",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ScrepyBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "screpy"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ScrepyBot/1.0 (+https://screpy.com/bot)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "clearscopebot",
+      "name": "Clearscopebot",
+      "operator": "Clearscope",
+      "description": "Reads pages for Clearscope's SEO content grading",
+      "docsUrl": "https://www.clearscope.io",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Clearscopebot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "clearscopebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; Clearscopebot/1.0)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "sitedecaybot",
+      "name": "SiteDecayBot",
+      "operator": "Site Decay",
+      "description": "Research crawler measuring how websites age: expiring certificates, outdated software and broken pages. It reads robots.txt and the homepage once per crawl",
+      "docsUrl": "https://sitedecay.com/bot",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SiteDecayBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "sitedecaybot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; SiteDecayBot/1.0; +https://sitedecay.com/bot)"
+      ],
+      "addedOn": "2026-12-01"
     },
     {
       "id": "agentreadyscan",
@@ -5318,6 +5853,45 @@
       "addedOn": "2026-01-13"
     },
     {
+      "id": "bnf-bot",
+      "name": "BnF",
+      "operator": "Bibliothèque nationale de France",
+      "description": "Archives French websites for the national library's legal deposit collection",
+      "docsUrl": "https://www.bnf.fr/fr/capture-de-votre-site-web-par-le-robot-de-la-bnf",
+      "category": "archiver",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "bnf.fr_bot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "bnf.fr_bot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "loc-web-archiving",
+      "name": "Library of Congress",
+      "operator": "Library of Congress",
+      "description": "Archives websites for the US Library of Congress collections",
+      "docsUrl": "https://www.loc.gov/programs/web-archiving/for-site-owners/",
+      "category": "archiver",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "loc.gov/programs/web-archiving"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
       "id": "ia-archiver",
       "name": "Internet Archive",
       "operator": "Internet Archive",
@@ -5416,6 +5990,67 @@
       },
       "examples": [],
       "addedOn": "2026-01-13"
+    },
+    {
+      "id": "criteobot",
+      "name": "CriteoBot",
+      "operator": "Criteo",
+      "description": "Criteo's ad crawler, which reads advertiser and publisher pages for ad targeting",
+      "docsUrl": "https://www.criteo.com/criteo-crawler/",
+      "category": "fetcher",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "CriteoBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "criteobot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "taboolabot",
+      "name": "Taboolabot",
+      "operator": "Taboola",
+      "description": "Reads publisher pages for Taboola's content recommendations and ads",
+      "docsUrl": "http://www.taboola.com",
+      "category": "fetcher",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Taboolabot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "taboolabot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "opengraph-io",
+      "name": "OpenGraph.io",
+      "operator": "OpenGraph.io",
+      "description": "Reads a page's Open Graph tags for apps that call the OpenGraph.io link-preview API",
+      "docsUrl": "https://opengraph.io",
+      "category": "fetcher",
+      "trigger": "user",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "opengraph.io"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 (compatible; OpenGraph.io/1.1; +https://opengraph.io/)"
+      ],
+      "addedOn": "2026-12-01"
     },
     {
       "id": "findfiles-linkchecker",
@@ -6610,6 +7245,28 @@
       "addedOn": "2026-01-13"
     },
     {
+      "id": "solvedearthlivenessbot",
+      "name": "SolvedEarthLivenessBot",
+      "operator": "Agentery",
+      "description": "Checks that AI services listed on Agentery are still up",
+      "docsUrl": "https://solved.earth/docs",
+      "category": "monitoring",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SolvedEarthLivenessBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "solvedearthlivenessbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "SolvedEarthLivenessBot/1.0 (+https://solved.earth/docs)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
       "id": "truetierbot",
       "name": "TrueTierBot",
       "operator": "TrueTier",
@@ -7513,6 +8170,70 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "zoominfobot",
+      "name": "ZoominfoBot",
+      "operator": "ZoomInfo",
+      "description": "Collects company and contact details for ZoomInfo's sales database",
+      "docsUrl": "https://www.zoominfo.com",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ZoominfoBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "zoominfobot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "solvedearthpricebot",
+      "name": "SolvedEarthPriceBot",
+      "operator": "Agentery",
+      "description": "Reads published prices of AI services for Agentery's price index and comparisons",
+      "docsUrl": "https://solved.earth",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SolvedEarthPriceBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "solvedearthpricebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; SolvedEarthPriceBot/2.0; +https://solved.earth)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "opensourcefinderbot",
+      "name": "OpenSourceFinderBot",
+      "operator": "FindOpenSources",
+      "description": "Collects project details for FindOpenSources, a directory of open-source software alternatives",
+      "docsUrl": "https://findopensources.com",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "OpenSourceFinderBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "opensourcefinderbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "OpenSourceFinderBot/1.0 (+https://findopensources.com; contact@findopensources.com)"
+      ],
+      "addedOn": "2026-12-01"
+    },
+    {
       "id": "tphotobot",
       "name": "tphotobot",
       "operator": "Estidraft",
@@ -8298,6 +9019,47 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "linkup-user",
+      "name": "Linkup-User",
+      "operator": "Linkup",
+      "description": "Linkup fetching a page live for a request made through its AI search API",
+      "docsUrl": "https://www.linkup.so/bot",
+      "category": "ai_assistant",
+      "trigger": "user",
+      "kind": "crawler",
+      "robotsToken": "Linkup-User",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "linkup-user"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [],
+      "addedOn": "2026-12-01"
+    },
+    {
+      "id": "harkbot",
+      "name": "HarkBot",
+      "operator": "Hark",
+      "description": "AI assistant fetcher from Hark. It publishes no bot page, so its operator is unconfirmed beyond Cloudflare's directory",
+      "category": "ai_assistant",
+      "trigger": "user",
+      "kind": "crawler",
+      "robotsToken": "HarkBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "harkbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "HarkBot/1.0"
+      ],
+      "addedOn": "2026-12-01"
     },
     {
       "id": "andi-user",

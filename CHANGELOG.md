@@ -1,5 +1,20 @@
 # Changelog
 
+## OWL v0.2.0 (2026-12-01)
+
+37 agents added, for 440 in total. No existing entry changed.
+
+- **AI training:** PrompsitCrawler, TrainingDataFoundationBot.
+- **AI search:** EurekaSearchBot, BorderxBot.
+- **AI crawlers a site's owner sets up** (`trigger: configured`): QualifiedBot, NavuBot, KarlaCrawler, ChathiveCrawler.
+- **AI agents and assistants:** Devin, EchoboxBot, Linkup-User, HarkBot.
+- **Search:** Epochal-Search, Mwmbl, T2Bot, LoadedBot, SeekportBot, Marginalia, FreespokeCrawler, and the
+  site-search crawlers Algolia Crawler, Coveobot and AddSearchBot.
+- **SEO and audits:** BLEXBot, SeobilityBot, Siteimprove, ScrepyBot, Clearscopebot, SiteDecayBot.
+- **Archivers:** the Bibliothèque nationale de France and the US Library of Congress.
+- **Fetchers:** CriteoBot, Taboolabot, OpenGraph.io.
+- **Monitoring and commercial:** SolvedEarthLivenessBot, SolvedEarthPriceBot, OpenSourceFinderBot, ZoominfoBot.
+
 ## OWL v0.1.2 (2026-11-29)
 
 Three User-Agent patterns matched people's in-app browsers, so they were narrowed:

@@ -10,7 +10,7 @@
     <a href="LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC%20BY%204.0-b72e6b?style=flat-square" alt="Data license CC BY 4.0"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-41485a?style=flat-square" alt="Code license MIT"></a>
   </p>
-  <p><a href="ontology/open-bot-ontology.ttl">Turtle</a> · <a href="ontology/open-bot-ontology.owl">RDF/XML</a> · <a href="data/ontology.json">JSON registry</a> · <a href="schema/ontology.schema.json">JSON Schema</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
+  <p><a href="ontology/open-bot-ontology.ttl">Turtle</a> · <a href="ontology/open-bot-ontology.owl">RDF/XML</a> · <a href="data/ontology.json">JSON registry</a> · <a href="schema/ontology.schema.json">JSON Schema</a> · <a href="https://www.kaggle.com/datasets/webdecoy/open-bot-ontology">Kaggle</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 </div>
 
 ![Illustration of a central graphite node connected to four glass nodes](assets/ontology-hero.webp)
@@ -105,6 +105,10 @@ SELECT ?agent ?operator ?trigger ?method WHERE {
 ```
 
 The ontology IRI is the unversioned RDF/XML URL on `main`. Its `owl:versionIRI` points to the RDF/XML asset for the corresponding [GitHub release](https://github.com/WebDecoy/open-bot-ontology/releases). OWL releases track [the ontology version](ontology/VERSION). The JSON registry’s `schemaVersion` tracks changes to the JSON format. See the [changelog](CHANGELOG.md) for dataset changes.
+
+## Kaggle dataset
+
+Each release is also published as a [Kaggle dataset](https://www.kaggle.com/datasets/webdecoy/open-bot-ontology) with a flat `agents.csv`, one row per agent, next to the registry and ontology files. `npm run build:kaggle` builds that copy in `dist/kaggle`.
 
 ## Validate or contribute
 

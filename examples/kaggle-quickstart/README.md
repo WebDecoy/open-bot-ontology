@@ -4,7 +4,9 @@
 
 ## Run it on Kaggle
 
-Open the dataset, choose **New Notebook**, and upload the file, or push it with the Kaggle CLI from this folder:
+The published copy is at [kaggle.com/code/chrisportscheller/open-bot-ontology-quickstart](https://www.kaggle.com/code/chrisportscheller/open-bot-ontology-quickstart). Choose **Copy & Edit** there to run your own.
+
+To publish a copy under your own account, change the `id` in `kernel-metadata.json` to your username and push it with the Kaggle CLI from this folder:
 
 ```sh
 kaggle kernels push -p .

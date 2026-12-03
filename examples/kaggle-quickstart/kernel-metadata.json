@@ -1,0 +1,13 @@
+{
+  "id": "webdecoy/open-bot-ontology-quickstart",
+  "title": "Open Bot Ontology quickstart",
+  "code_file": "open-bot-ontology-quickstart.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["webdecoy/open-bot-ontology"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

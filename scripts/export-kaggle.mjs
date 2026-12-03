@@ -1,6 +1,7 @@
 // Builds the Kaggle copy of the registry in dist/kaggle: a flat agents.csv, the
 // registry and ontology files as released, and dataset-metadata.json for the
 // kaggle CLI. Definitions only, the same as the registry it is built from.
+// The cover is 560x280 because the CLI crops exactly that rectangle.
 import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 
 const root = (path) => new URL('../' + path, import.meta.url)
@@ -75,14 +76,19 @@ const metadata = {
   title: 'Open Bot Ontology: AI Crawlers and Web Bots',
   subtitle: 'Who runs each web crawler and AI agent, and how to verify it',
   id: 'webdecoy/open-bot-ontology',
-  licenses: [{ name: 'CC-BY-4.0' }],
+  // The name Kaggle's metadata update accepts; it rejects the short 'CC-BY-4.0'.
+  licenses: [{ name: 'Attribution 4.0 International (CC BY 4.0)' }],
   keywords: ['internet', 'artificial intelligence', 'computer science', 'websites', 'online communities'],
   description,
+  userSpecifiedSources:
+    "Generated from the bot registry WebDecoy runs in production (https://github.com/WebDecoy/open-bot-ontology). Entries come from each operator's own documentation where it exists, linked in docs_url, from published IP range lists, and from User-Agent strings observed by WebDecoy sensors. An undocumented agent says so in its description.",
+  expectedUpdateFrequency: 'weekly',
+  image: 'dataset-cover-image.png',
   resources: [
     {
       path: 'agents.csv',
       description: 'One row per agent',
-      schema: { fields: columns.map(([name, title]) => ({ name, title, type: name === 'respects_robots' ? 'boolean' : name === 'match_priority' ? 'integer' : 'string' })) }
+      schema: { fields: columns.map(([name, description]) => ({ name, description, type: name === 'respects_robots' ? 'boolean' : name === 'match_priority' ? 'numeric' : 'string' })) }
     },
     { path: 'ontology.json', description: 'Full registry with category and trigger definitions' },
     { path: 'ontology.schema.json', description: 'JSON Schema for the registry' },
@@ -100,4 +106,5 @@ copyFileSync(root('data/ontology.json'), new URL('ontology.json', out))
 copyFileSync(root('schema/ontology.schema.json'), new URL('ontology.schema.json', out))
 copyFileSync(root('ontology/open-bot-ontology.ttl'), new URL('open-bot-ontology.ttl', out))
 copyFileSync(root('ontology/open-bot-ontology.owl'), new URL('open-bot-ontology.owl', out))
+copyFileSync(root('assets/kaggle-cover.png'), new URL('dataset-cover-image.png', out))
 console.log(`dist/kaggle: ${registry.agents.length} agents, v${version}`)

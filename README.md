@@ -65,6 +65,7 @@ Keep the records in dataset order. The first matching substring wins. For exampl
 
 - [Astro SSR regression test](examples/astro-crawler-regression/) replays browser and crawler fixtures against the built server.
 - [RDFLib coverage query](examples/rdflib-verification/) counts agents with published verification methods recorded in the OWL graph.
+- [Kaggle quickstart notebook](examples/kaggle-quickstart/) explores `agents.csv` with pandas and matches User-Agents in registry order.
 
 ## Why the trigger matters
 

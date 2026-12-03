@@ -1087,6 +1087,50 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "dulenobot",
+      "name": "dulenobot",
+      "operator": "duleno",
+      "description": "Builds duleno's database of the public web, which AI agents query. It publishes no crawler page",
+      "docsUrl": "https://duleno.com",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "dulenobot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "dulenobot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "dulenobot/0.1 (contact: chris+bot@duleno.com)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
+      "id": "secureaibot",
+      "name": "SecureAIBot",
+      "operator": "Secure AI",
+      "description": "Builds the search index for Secure AI, a private AI assistant. It publishes no crawler page",
+      "docsUrl": "https://secureai.one",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SecureAIBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "secureaibot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; SecureAIBot/0.1; search index for secureai.one)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
       "id": "eurekasearchbot",
       "name": "EurekaSearchBot",
       "operator": "Logicance",
@@ -2774,6 +2818,28 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "aprycobot",
+      "name": "AprycoBot",
+      "operator": "Apryco",
+      "description": "Builds the index behind the Apryco Search API. It honors robots.txt and publishes the IP addresses it crawls from",
+      "docsUrl": "https://apryco.com/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "AprycoBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "aprycobot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "AprycoBot/0.1 (+https://apryco.com/bot)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
       "id": "seekportbot",
       "name": "SeekportBot",
       "operator": "Seekport",
@@ -3807,6 +3873,31 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "vercatus",
+      "name": "Vercatus",
+      "operator": "Vercatus",
+      "description": "Audits a Vercatus customer's own site and reads pages that AI answer engines cite, to see which brands they name. It signs its requests with Web Bot Auth",
+      "docsUrl": "https://vercatus.com/crawler",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Vercatus",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "vercatus/"
+      ],
+      "verification": {
+        "methods": [
+          "web-bot-auth"
+        ],
+        "signatureDirectory": "https://vercatus.com"
+      },
+      "examples": [
+        "Vercatus/1.0 (+https://vercatus.com/crawler)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
       "id": "blexbot",
       "name": "BLEXBot",
       "operator": "WebMeUp",
@@ -4671,6 +4762,49 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "merchantsecurityscanner",
+      "name": "MerchantSecurityScanner",
+      "operator": "Stripe",
+      "description": "Stripe's scan of the websites of businesses that use Stripe for signs of common vulnerabilities",
+      "docsUrl": "https://support.stripe.com/questions/did-stripe-scan-my-website-for-security-vulnerabilities",
+      "category": "security_scanner",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "merchantsecurityscanner"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "MerchantSecurityScanner/1.0 (+https://stri.pe/go/merchant-security-scanner)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
+      "id": "tldwpbot",
+      "name": "TLDWPBot",
+      "operator": "TLDWP",
+      "description": "Checks WordPress sites for a fixed set of publicly reachable exposures, for TLDWP's WordPress domain dataset",
+      "docsUrl": "https://tldwp.com/about.php",
+      "category": "security_scanner",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "TLDWPBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "tldwpbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "TLDWPBot/1.0 (+https://tldwp.com/about.php)"
+      ],
+      "addedOn": "2026-12-03"
     },
     {
       "id": "bitsightbot",
@@ -5992,6 +6126,28 @@
       "addedOn": "2026-01-13"
     },
     {
+      "id": "curlshipbot",
+      "name": "CurlShipBot",
+      "operator": "CurlShip",
+      "description": "Crawler for CurlShip, a product directory. It publishes no crawler page",
+      "docsUrl": "https://curlship.com",
+      "category": "fetcher",
+      "trigger": "user",
+      "kind": "crawler",
+      "robotsToken": "CurlShipBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "curlshipbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "CurlShipBot/1.0 (+https://curlship.com)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
       "id": "criteobot",
       "name": "CriteoBot",
       "operator": "Criteo",
@@ -7245,6 +7401,49 @@
       "addedOn": "2026-01-13"
     },
     {
+      "id": "sealkeeperbot",
+      "name": "SealKeeperBot",
+      "operator": "SealKeeper",
+      "description": "Checks public A2A agent endpoints: reads the agent card and sends the example task each listed skill gives. It honors robots.txt",
+      "docsUrl": "https://sealkeeper.run/checks",
+      "category": "monitoring",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SealKeeperBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "sealkeeperbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "SealKeeperBot/1.0 (+https://sealkeeper.run/checks)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
+      "id": "webdecoysitehealth",
+      "name": "WebDecoySiteHealth",
+      "operator": "WebDecoy",
+      "description": "WebDecoy's weekly link check of its own website. It requests no other site",
+      "docsUrl": "https://webdecoy.com",
+      "category": "monitoring",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "webdecoysitehealth"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "WebDecoySiteHealth/1.0 (+https://webdecoy.com; internal weekly link check)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
       "id": "solvedearthlivenessbot",
       "name": "SolvedEarthLivenessBot",
       "operator": "Agentery",
@@ -7789,6 +7988,28 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "openbeatbot",
+      "name": "OpenBeatBot",
+      "operator": "OpenBeat",
+      "description": "Reads publishers' feeds and articles for OpenBeat, an AI news site",
+      "docsUrl": "https://openbeat.io/about#bot",
+      "category": "feed_reader",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "OpenBeatBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "openbeatbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "OpenBeatBot/1.0 (+https://openbeat.io/about#bot)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
       "id": "andifeedbot",
       "name": "AndiFeedBot",
       "operator": "Andi",
@@ -8168,6 +8389,94 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "hiddentiesresearchbot",
+      "name": "HiddenTiesResearchBot",
+      "operator": "Hidden Ties",
+      "description": "Collects public evidence of which companies use which AI providers, for Hidden Ties' sales research database",
+      "docsUrl": "https://hiddenties.com",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "HiddenTiesResearchBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "hiddentiesresearchbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "HiddenTiesResearchBot/1.0 (+https://hiddenties.com)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
+      "id": "trustedbypeoplebot",
+      "name": "TrustedByPeople.com Bot",
+      "operator": "TrustedByPeople",
+      "description": "Reads the schema.org markup on a business's home page to fill in its profile on TrustedByPeople, a review site. It reads robots.txt and the home page once",
+      "docsUrl": "https://trustedbypeople.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "TrustedByPeople.com Bot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "trustedbypeople"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; TrustedByPeople.com Bot/1.0; +https://trustedbypeople.com/bot)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
+      "id": "launchmicbot",
+      "name": "LaunchMicBot",
+      "operator": "LaunchMic",
+      "description": "Collects product facts for LaunchMic, a software comparison directory",
+      "docsUrl": "https://launchmic.com",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "LaunchMicBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "launchmicbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "LaunchMicBot/1.0 (+https://launchmic.com)"
+      ],
+      "addedOn": "2026-12-03"
+    },
+    {
+      "id": "uncoveredlistbot",
+      "name": "UncoveredListBot",
+      "operator": "UncoveredList",
+      "description": "Looks up the phone number a newly registered business publishes on its own website, for UncoveredList's sales lead lists. It honors robots.txt",
+      "docsUrl": "https://uncoveredlist.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "UncoveredListBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "uncoveredlistbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "UncoveredListBot/1.0 (+https://uncoveredlist.com/bot)"
+      ],
+      "addedOn": "2026-12-03"
     },
     {
       "id": "zoominfobot",

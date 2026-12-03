@@ -1,5 +1,17 @@
 # Changelog
 
+## OWL v0.3.0 (2026-12-03)
+
+14 agents added, for 454 in total. No existing entry changed.
+
+- **AI search:** dulenobot, SecureAIBot.
+- **Search:** AprycoBot, which publishes the IP addresses it crawls from.
+- **SEO and audits:** Vercatus, which signs its requests and publishes a key directory.
+- **Security scanners:** MerchantSecurityScanner (Stripe), TLDWPBot.
+- **Fetchers and feeds:** CurlShipBot, OpenBeatBot.
+- **Monitoring:** SealKeeperBot, and WebDecoySiteHealth, WebDecoy's own link check of its website.
+- **Commercial:** HiddenTiesResearchBot, TrustedByPeople.com Bot, LaunchMicBot, UncoveredListBot.
+
 ## OWL v0.2.0 (2026-12-01)
 
 37 agents added, for 440 in total. No existing entry changed.

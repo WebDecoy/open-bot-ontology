@@ -18,6 +18,8 @@ Run `npm run validate` and commit both regenerated artifacts with the source cha
 tagged OWL release, update `ontology/VERSION` before exporting so the version IRI names the new release asset.
 Update the version, release date, and release URL in `CITATION.cff` for the same release.
 Set its `doi` when the new version has an archive DOI. Remove the prior version's DOI when preparing a release without one.
+After the release is tagged, run `npm run build:kaggle` and publish `dist/kaggle` as a new version of the Kaggle dataset
+(`kaggle datasets version -p dist/kaggle -m "vX.Y.Z"`). Maintainers do this; it needs the dataset owner's Kaggle token.
 
 We prefer the operator's own documentation over third-party directories. When a bot is undocumented we say so
 in its description rather than guess.

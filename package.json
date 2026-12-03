@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "validate": "node scripts/validate.mjs && node scripts/export-owl.mjs --check",
-    "build:owl": "node scripts/export-owl.mjs"
+    "build:owl": "node scripts/export-owl.mjs",
+    "build:kaggle": "node scripts/export-kaggle.mjs"
   },
   "devDependencies": {
     "ajv": "8.17.1",

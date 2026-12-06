@@ -1,5 +1,16 @@
 # Changelog
 
+## OWL v0.4.0 (2026-12-06)
+
+15 agents added, for 469 in total. No existing entry changed.
+
+- **Search:** BertinaBot, a Persian-language search engine.
+- **SEO and media monitoring:** Buck (Hypefactors).
+- **Security scanners:** the IISEC research scanner of the Institute of Information Security, Yokohama.
+- **Fetchers:** QUIC.cloud Bot (qcbot), Akkoma link previews, ArenaUnfurlBot, EzoicBot.
+- **Monitoring:** WellknownBot, which checks agent and MCP endpoints.
+- **Commercial:** Kaupr, StrataDB-Bot, Quantcastbot, chainofsalebot, StackScopeBot (FirstSited), OusanBot, TechLeadsBot.
+
 ## OWL v0.3.0 (2026-12-03)
 
 14 agents added, for 454 in total. No existing entry changed.

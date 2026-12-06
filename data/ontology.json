@@ -2818,6 +2818,28 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "bertinabot",
+      "name": "BertinaBot",
+      "operator": "Bertina",
+      "description": "Crawler for Bertina, a Persian-language search engine. It honors robots.txt and says it does not retry under another name when refused",
+      "docsUrl": "https://search.bertina.ir/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "BertinaBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "bertinabot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; BertinaBot/1.0; +https://search.bertina.ir/bot)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
       "id": "aprycobot",
       "name": "AprycoBot",
       "operator": "Apryco",
@@ -3873,6 +3895,28 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "buck",
+      "name": "Buck",
+      "operator": "Hypefactors",
+      "description": "Media monitoring crawler for Hypefactors, which tracks where brands are mentioned. It honors robots.txt",
+      "docsUrl": "https://app.hypefactors.com/media-monitoring/about.html",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Buck",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "hypefactors.com"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Buck/2.6.0; (+https://app.hypefactors.com/media-monitoring/about.html)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
       "id": "vercatus",
       "name": "Vercatus",
       "operator": "Vercatus",
@@ -4762,6 +4806,27 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "iisec",
+      "name": "IISEC research scanner",
+      "operator": "Institute of Information Security",
+      "description": "Research scanner from the Institute of Information Security, a graduate school in Yokohama. It sends a Chrome User-Agent that names the institute and publishes no scanner page",
+      "docsUrl": "https://www.iisec.ac.jp",
+      "category": "security_scanner",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "iisec.ac.jp"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko, Yokohama Institute of Information Security  https://www.iisec.ac.jp) Chrome/124.0.0.0 Safari/537.36"
+      ],
+      "addedOn": "2026-12-06"
     },
     {
       "id": "merchantsecurityscanner",
@@ -6126,6 +6191,93 @@
       "addedOn": "2026-01-13"
     },
     {
+      "id": "qcbot",
+      "name": "QUIC.cloud Bot",
+      "operator": "QUIC.cloud",
+      "description": "Fetches a QUIC.cloud customer's own pages and images for the optimization services enabled in the LiteSpeed Cache plugin",
+      "docsUrl": "https://docs.quic.cloud/services/qcbot/",
+      "category": "fetcher",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "qcbot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "qcbot/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; qcbot/1.0; +http://quic.cloud/bot.html) Chrome/112.0.0.0 Safari/537.36"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "akkoma",
+      "name": "Akkoma",
+      "operator": "Open Source",
+      "description": "An Akkoma server fetching link previews for a post",
+      "docsUrl": "https://akkoma.social",
+      "category": "fetcher",
+      "trigger": "user",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "akkoma "
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Akkoma 3.9.3-0-g9d7c877; https://social.example <admin@social.example>, Akkoma 3.9.3-0-g9d7c877; https://social.example <admin@social.example>; Bot"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "arenaunfurlbot",
+      "name": "ArenaUnfurlBot",
+      "operator": "Arena",
+      "description": "Fetches link previews for Arena, an AI model comparison site",
+      "docsUrl": "https://arena.ai",
+      "category": "fetcher",
+      "trigger": "user",
+      "kind": "crawler",
+      "robotsToken": "ArenaUnfurlBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "arenaunfurlbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ArenaUnfurlBot/1.0 (Link preview bot for AI model comparison platform; +https://arena.ai) Mozilla/5.0 (compatible)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "ezoicbot",
+      "name": "EzoicBot",
+      "operator": "Ezoic",
+      "description": "Ezoic's crawler, which reads publisher pages for its ad platform, including checks that a site's Ezoic integration works. It honors robots.txt",
+      "docsUrl": "https://www.ezoic.com/bot/",
+      "category": "fetcher",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "EzoicBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "ezoicbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.85 Safari/537.36 X-Middleton/1 (compatible; EzoicBot-IntegrationCheck; +https://www.ezoic.com/bot/)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
       "id": "curlshipbot",
       "name": "CurlShipBot",
       "operator": "CurlShip",
@@ -7401,6 +7553,28 @@
       "addedOn": "2026-01-13"
     },
     {
+      "id": "wellknownbot",
+      "name": "WellknownBot",
+      "operator": "Wellknown",
+      "description": "Reads agent cards and checks that declared MCP and agent endpoints respond, for Wellknown's index of agent capabilities. It honors robots.txt",
+      "docsUrl": "https://wellknown.network/bot",
+      "category": "monitoring",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "WellknownBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "wellknownbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "WellknownBot/0.1 (+https://wellknown.network/bot)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
       "id": "sealkeeperbot",
       "name": "SealKeeperBot",
       "operator": "SealKeeper",
@@ -8389,6 +8563,160 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "kaupr",
+      "name": "Kaupr",
+      "operator": "Kaupr",
+      "description": "Records which technologies a website uses and details about the company behind it, for Kaupr's company data",
+      "docsUrl": "https://kaupr.com/about/crawler",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Kaupr",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "kaupr/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; Kaupr/1.0; +https://kaupr.com/about/crawler)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "stratadb-bot",
+      "name": "StrataDB-Bot",
+      "operator": "StrataDB",
+      "description": "Collects public pages for StrataDB's database of companies, their technology and their vendors. It honors robots.txt",
+      "docsUrl": "https://stratadb.io/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "StrataDB-Bot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "stratadb-bot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "StrataDB-Bot/0.1 (+https://stratadb.io/bot)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "quantcastbot",
+      "name": "Quantcastbot",
+      "operator": "Quantcast",
+      "description": "Quantcast's ad crawler. It reads page content for audience targeting, honoring robots.txt, and checks ad landing pages, ignoring it",
+      "docsUrl": "https://www.quantcast.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Quantcastbot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "quantcastbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Quantcastbot/2.0 (+http://www.quantcast.com/bot)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "chainofsalebot",
+      "name": "chainofsalebot",
+      "operator": "chainofsale",
+      "description": "Reads the ads.txt, app-ads.txt and sellers.json files that ad sellers publish, for chainofsale's ad supply chain reports. It honors robots.txt",
+      "docsUrl": "https://chainofsale.com/crawler/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "chainofsalebot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "chainofsalebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "chainofsalebot/0.1 (+https://chainofsale.com/crawler/)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "stackscopebot",
+      "name": "StackScopeBot",
+      "operator": "FirstSited",
+      "description": "Finds newly launched business websites for FirstSited, formerly StackScope",
+      "docsUrl": "https://stackscope.dev/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "StackScopeBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "stackscopebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; StackScopeBot/1.0; +https://stackscope.dev/bot)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "ousanbot",
+      "name": "OusanBot",
+      "operator": "Ousan",
+      "description": "Visits a site's home page about once a week to record its server, technologies and certificate for Ousan's website profiles",
+      "docsUrl": "https://ousan.io/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "OusanBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "ousanbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; OusanBot/1.0; +https://ousan.io/bot)"
+      ],
+      "addedOn": "2026-12-06"
+    },
+    {
+      "id": "techleadsbot",
+      "name": "TechLeadsBot",
+      "operator": "TechLeads",
+      "description": "Reads a site's home page and up to three linked pages for TechLeads, a directory of the technologies websites use. It honors robots.txt",
+      "docsUrl": "https://techleads.fyi/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "TechLeadsBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "techleadsbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; TechLeadsBot/1.0; +https://techleads.fyi/bot)"
+      ],
+      "addedOn": "2026-12-06"
     },
     {
       "id": "hiddentiesresearchbot",

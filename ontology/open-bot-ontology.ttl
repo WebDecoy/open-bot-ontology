@@ -9,8 +9,8 @@
 
 <https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl>
     rdf:type owl:Ontology ;
-    owl:versionIRI <https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.3.0/open-bot-ontology.owl> ;
-    owl:versionInfo "0.3.0" ;
+    owl:versionIRI <https://github.com/WebDecoy/open-bot-ontology/releases/download/v0.4.0/open-bot-ontology.owl> ;
+    owl:versionInfo "0.4.0" ;
     rdfs:label "Open Bot Ontology" ;
     rdfs:comment "Definitions of known bots, crawlers, AI agents and HTTP tools: who operates them, why they fetch, what causes a fetch, how they identify themselves and how a claim to be one can be verified. Definitions only: no traffic measurements." ;
     dct:creator "WebDecoy" ;
@@ -2643,6 +2643,24 @@ obot:agent-agentdrivesagent
     obot:userAgentPattern "agentdrivesagent/" ;
     obot:verificationMethod obot:method-web-bot-auth .
 
+obot:agent-bertinabot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "BertinaBot" ;
+    rdfs:comment "Crawler for Bertina, a Persian-language search engine. It honors robots.txt and says it does not retry under another name when refused" ;
+    obot:registryId "bertinabot" ;
+    obot:operator "Bertina" ;
+    obot:documentationUrl "https://search.bertina.ir/bot" ;
+    obot:category obot:category-search_crawler ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "BertinaBot" ;
+    obot:respectsRobots "true"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "125"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "bertinabot" ;
+    obot:userAgentExample "Mozilla/5.0 (compatible; BertinaBot/1.0; +https://search.bertina.ir/bot)" .
+
 obot:agent-aprycobot
     rdf:type owl:NamedIndividual ;
     rdf:type obot:Crawler ;
@@ -2656,7 +2674,7 @@ obot:agent-aprycobot
     obot:robotsToken "AprycoBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "125"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "126"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "aprycobot" ;
     obot:userAgentExample "AprycoBot/0.1 (+https://apryco.com/bot)" .
@@ -2674,7 +2692,7 @@ obot:agent-seekportbot
     obot:robotsToken "SeekportBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "126"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "127"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "seekportbot" .
 
@@ -2691,7 +2709,7 @@ obot:agent-marginalia
     obot:robotsToken "search.marginalia.nu" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "127"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "128"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "search.marginalia.nu" .
 
@@ -2708,7 +2726,7 @@ obot:agent-freespokecrawler
     obot:robotsToken "FreespokeCrawler" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "128"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "129"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "freespokecrawler" .
 
@@ -2725,7 +2743,7 @@ obot:agent-algolia-crawler
     obot:robotsToken "Algolia Crawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "129"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "130"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "algolia crawler" .
 
@@ -2742,7 +2760,7 @@ obot:agent-coveobot
     obot:robotsToken "Coveobot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "130"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "131"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "coveobot" .
 
@@ -2759,7 +2777,7 @@ obot:agent-addsearchbot
     obot:robotsToken "AddSearchBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "131"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "132"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "addsearchbot" .
 
@@ -2776,7 +2794,7 @@ obot:agent-epochal-search
     obot:robotsToken "Epochal-Search" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "132"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "133"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "epochal-search" ;
     obot:userAgentExample "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 (compatible; Epochal-Search/1.0; +https://crawler.epochal.com)" .
@@ -2794,7 +2812,7 @@ obot:agent-mwmbl-crawler
     obot:robotsToken "mwmbl-crawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "133"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "134"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "mwmbl-crawler" ;
     obot:userAgentExample "mwmbl-crawler/2.0.11 (https://github.com/mwmbl/mwmbl/ contact seacradle@tuta.com)" .
@@ -2812,7 +2830,7 @@ obot:agent-t2bot
     obot:robotsToken "T2Bot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "134"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "135"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "t2bot/" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; T2Bot/1.0; +https://t2ind.com/bot)" .
@@ -2830,7 +2848,7 @@ obot:agent-loadedbot
     obot:robotsToken "LoadedBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "135"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "136"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "loadedbot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; LoadedBot/1.0; +https://loaded.ai/bot)" .
@@ -2848,7 +2866,7 @@ obot:agent-jambot
     obot:robotsToken "Jambot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "136"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "137"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "jambot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; Jambot/1.0.0; +https://jambot.com/webmaster.html; crawler@jambot.com)" .
@@ -2866,7 +2884,7 @@ obot:agent-fyndbot
     obot:robotsToken "fyndbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "137"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "138"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "fyndbot" ;
     obot:userAgentExample "fyndbot (crawler; https://fynd.bot)" .
@@ -2884,7 +2902,7 @@ obot:agent-pexelsbot
     obot:robotsToken "PexelsBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "138"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "139"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "pexelsbot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; PexelsBot/1.0; +https://pexels.de/bot)" .
@@ -2902,7 +2920,7 @@ obot:agent-360spider
     obot:robotsToken "360Spider" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-17" ;
-    obot:matchPriority "139"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "140"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "360spider" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; 360Spider)" .
@@ -2920,7 +2938,7 @@ obot:agent-cgmsearchbot
     obot:robotsToken "CGMSearchBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-17" ;
-    obot:matchPriority "140"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "141"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "cgmsearchbot" ;
     obot:userAgentExample "CGMSearchBot/1.0 (+https://www.cgmimm.com/bot)" .
@@ -2938,7 +2956,7 @@ obot:agent-iboubot
     obot:robotsToken "IbouBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-08-25" ;
-    obot:matchPriority "141"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "142"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://ibou.io"^^xsd:anyURI ;
     obot:userAgentPattern "iboubot" ;
@@ -2959,7 +2977,7 @@ obot:agent-googlebot
     obot:robotsToken "Googlebot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "142"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "143"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "googlebot" ;
     obot:verificationMethod obot:method-ip-ranges ;
@@ -2987,7 +3005,7 @@ obot:agent-google-inspectiontool
     obot:robotsToken "Google-InspectionTool" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-09-22" ;
-    obot:matchPriority "143"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "144"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-inspectiontool" .
 
@@ -3004,7 +3022,7 @@ obot:agent-bingbot
     obot:robotsToken "Bingbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "144"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "145"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "bingbot" ;
     obot:verificationMethod obot:method-ip-ranges ;
@@ -3032,7 +3050,7 @@ obot:agent-msnbot
     obot:robotsToken "msnbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-09-22" ;
-    obot:matchPriority "145"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "146"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "msnbot" .
 
@@ -3049,7 +3067,7 @@ obot:agent-yandexbot
     obot:robotsToken "YandexBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "146"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "147"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "yandexbot" ;
     obot:userAgentPattern "yandex.com/bots" ;
@@ -3072,7 +3090,7 @@ obot:agent-baiduspider
     obot:robotsToken "Baiduspider" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "147"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "148"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "baiduspider" ;
     obot:verificationMethod obot:method-reverse-dns ;
@@ -3092,7 +3110,7 @@ obot:agent-petalbot
     obot:robotsToken "PetalBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "148"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "149"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "petalbot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible;PetalBot;+https://webmaster.petalsearch.com/site/petalbot)" ;
@@ -3112,7 +3130,7 @@ obot:agent-duckduckbot
     obot:robotsToken "DuckDuckBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "149"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "150"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://bot.duckduckgo.com"^^xsd:anyURI ;
     obot:userAgentPattern "duckduckbot" ;
@@ -3141,7 +3159,7 @@ obot:agent-applebot
     obot:robotsToken "Applebot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "150"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "151"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "applebot" ;
     obot:verificationMethod obot:method-ip-ranges ;
@@ -3168,7 +3186,7 @@ obot:agent-sogou
     obot:robotsToken "Sogou" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "151"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "152"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "sogou" ;
     obot:verificationMethod obot:method-reverse-dns ;
@@ -3187,7 +3205,7 @@ obot:agent-qwantify
     obot:robotsToken "Qwantify" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "152"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "153"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "qwantify" ;
     obot:userAgentPattern "qwantbot" ;
@@ -3206,7 +3224,7 @@ obot:agent-naver
     obot:robotsToken "Naver" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "153"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "154"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://bot.naver.com"^^xsd:anyURI ;
     obot:userAgentPattern "yeti/" ;
@@ -3227,7 +3245,7 @@ obot:agent-seznam
     obot:robotsToken "SeznamBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "154"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "155"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "seznambot" .
 
@@ -3244,7 +3262,7 @@ obot:agent-ecosia
     obot:robotsToken "Ecosia" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "155"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "156"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean .
 
 obot:agent-mojeek
@@ -3260,7 +3278,7 @@ obot:agent-mojeek
     obot:robotsToken "MojeekBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "156"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "157"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "mojeekbot" .
 
@@ -3277,7 +3295,7 @@ obot:agent-yahoo-slurp
     obot:robotsToken "Slurp" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "157"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "158"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "slurp" .
 
@@ -3294,7 +3312,7 @@ obot:agent-bravebot
     obot:robotsToken "Bravebot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "158"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "159"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "bravebot" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Bravebot/1.0; +https://search.brave.com/help/brave-search-crawler) Chrome/W.X.Y.Z Safari/537.36" .
@@ -3312,7 +3330,7 @@ obot:agent-coccocbot
     obot:robotsToken "coccocbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "159"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "160"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "coccocbot" ;
     obot:userAgentPattern "help.coccoc.com" ;
@@ -3332,7 +3350,7 @@ obot:agent-yisouspider
     obot:robotsToken "YisouSpider" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "160"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "161"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "yisouspider" ;
     obot:userAgentExample "Mozilla/5.0 (iPhone; CPU iPhone OS 16_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.2 Mobile/15E148 YisouSpider/5.0 Safari/604.1" .
@@ -3350,7 +3368,7 @@ obot:agent-yepbot
     obot:robotsToken "YepBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "161"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "162"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "yepbot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; YepBot/1.0; +http://yep.com/yepbot/)" .
@@ -3368,7 +3386,7 @@ obot:agent-googleother
     obot:robotsToken "GoogleOther" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "162"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "163"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "googleother" ;
     obot:userAgentExample "GoogleOther" .
@@ -3386,7 +3404,7 @@ obot:agent-storebot-google
     obot:robotsToken "Storebot-Google" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "163"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "164"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "storebot-google" .
 
@@ -3403,7 +3421,7 @@ obot:agent-geedo
     obot:robotsToken "GeedoBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "164"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "165"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://geedo.com"^^xsd:anyURI ;
     obot:userAgentPattern "geedoshopproductfinder" ;
@@ -3425,7 +3443,7 @@ obot:agent-yacybot
     obot:robotsToken "yacybot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "165"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "166"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "yacybot" .
 
@@ -3442,7 +3460,7 @@ obot:agent-cl0q
     obot:robotsToken "cl0q-crawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "166"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "167"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "cl0q-crawler" ;
     obot:userAgentPattern "cl0q-discovery" ;
@@ -3461,7 +3479,7 @@ obot:agent-amazon-product-discovery
     obot:robotsToken "AmazonProductDiscovery" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "167"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "168"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "amazonproductdiscovery" ;
     obot:userAgentPattern "amazonsellerinitiatedlisting" .
@@ -3479,7 +3497,7 @@ obot:agent-officestorebot
     obot:robotsToken "officestorebot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "168"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "169"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "officestorebot" .
 
@@ -3496,7 +3514,7 @@ obot:agent-semanticscholarbot
     obot:robotsToken "SemanticScholarBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "169"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "170"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "semanticscholarbot" .
 
@@ -3513,9 +3531,27 @@ obot:agent-ntentbot
     obot:robotsToken "NTENTbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "170"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "171"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "ntentbot" .
+
+obot:agent-buck
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "Buck" ;
+    rdfs:comment "Media monitoring crawler for Hypefactors, which tracks where brands are mentioned. It honors robots.txt" ;
+    obot:registryId "buck" ;
+    obot:operator "Hypefactors" ;
+    obot:documentationUrl "https://app.hypefactors.com/media-monitoring/about.html" ;
+    obot:category obot:category-seo_crawler ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "Buck" ;
+    obot:respectsRobots "true"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "172"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "hypefactors.com" ;
+    obot:userAgentExample "Buck/2.6.0; (+https://app.hypefactors.com/media-monitoring/about.html)" .
 
 obot:agent-vercatus
     rdf:type owl:NamedIndividual ;
@@ -3530,7 +3566,7 @@ obot:agent-vercatus
     obot:robotsToken "Vercatus" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "171"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "173"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://vercatus.com"^^xsd:anyURI ;
     obot:userAgentPattern "vercatus/" ;
@@ -3550,7 +3586,7 @@ obot:agent-blexbot
     obot:robotsToken "BLEXBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "172"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "174"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "blexbot" .
 
@@ -3567,7 +3603,7 @@ obot:agent-seobilitybot
     obot:robotsToken "SeobilityBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "173"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "175"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "seobilitybot" .
 
@@ -3584,7 +3620,7 @@ obot:agent-siteimprove
     obot:robotsToken "SiteCheck-sitecrawl" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "174"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "176"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "sitecheck-sitecrawl" .
 
@@ -3601,7 +3637,7 @@ obot:agent-screpybot
     obot:robotsToken "ScrepyBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "175"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "177"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "screpy" ;
     obot:userAgentExample "ScrepyBot/1.0 (+https://screpy.com/bot)" .
@@ -3619,7 +3655,7 @@ obot:agent-clearscopebot
     obot:robotsToken "Clearscopebot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "176"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "178"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "clearscopebot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; Clearscopebot/1.0)" .
@@ -3637,7 +3673,7 @@ obot:agent-sitedecaybot
     obot:robotsToken "SiteDecayBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "177"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "179"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "sitedecaybot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; SiteDecayBot/1.0; +https://sitedecay.com/bot)" .
@@ -3655,7 +3691,7 @@ obot:agent-agentreadyscan
     obot:robotsToken "AgentReadyScan" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "178"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "180"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "agentreadyscan" ;
     obot:userAgentExample "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0 Safari/537.36 AgentReadyScan/0.1 (+https://agentready.co/methodology)" .
@@ -3673,7 +3709,7 @@ obot:agent-crawlcheck
     obot:robotsToken "CrawlCheck" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "179"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "181"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "crawlcheck/" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; CrawlCheck/1.0; +https://crawlcheck.io/bot)" .
@@ -3691,7 +3727,7 @@ obot:agent-kostobot
     obot:robotsToken "KostoBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "180"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "182"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "kostobot" ;
     obot:userAgentExample "KostoBot/1.0 (+https://getkosto.com/bot)" .
@@ -3709,7 +3745,7 @@ obot:agent-keys-so-bot
     obot:robotsToken "keys-so-bot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "181"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "183"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "keys-so-bot" ;
     obot:userAgentExample "Mozilla/5.0 (keys-so-bot)" .
@@ -3727,7 +3763,7 @@ obot:agent-crolbot
     obot:robotsToken "CrolBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-16" ;
-    obot:matchPriority "182"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "184"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "crolbot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; CrolBot/0.1; +https://cloro.dev)" .
@@ -3745,7 +3781,7 @@ obot:agent-ahrefsbot
     obot:robotsToken "AhrefsBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "183"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "185"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://ahrefs.com"^^xsd:anyURI ;
     obot:userAgentPattern "ahrefsbot" ;
@@ -3768,7 +3804,7 @@ obot:agent-semrushbot
     obot:robotsToken "SemrushBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "184"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "186"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "semrushbot" ;
     obot:userAgentPattern "semrush" ;
@@ -3788,7 +3824,7 @@ obot:agent-mj12bot
     obot:robotsToken "MJ12bot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "185"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "187"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "mj12bot" ;
     obot:verificationMethod obot:method-reverse-dns ;
@@ -3807,7 +3843,7 @@ obot:agent-dotbot
     obot:robotsToken "DotBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "186"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "188"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "dotbot" .
 
@@ -3824,7 +3860,7 @@ obot:agent-rogerbot
     obot:robotsToken "rogerbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "187"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "189"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "rogerbot" .
 
@@ -3841,7 +3877,7 @@ obot:agent-screaming-frog
     obot:robotsToken "Screaming Frog SEO Spider" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "188"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "190"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "screaming frog" .
 
@@ -3858,7 +3894,7 @@ obot:agent-sitebulb
     obot:robotsToken "Sitebulb" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "189"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "191"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "sitebulb" .
 
@@ -3875,7 +3911,7 @@ obot:agent-deepcrawl
     obot:robotsToken "DeepCrawl" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "190"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "192"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "deepcrawl" ;
     obot:userAgentPattern "lumar" .
@@ -3893,7 +3929,7 @@ obot:agent-oncrawl
     obot:robotsToken "OnCrawl" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "191"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "193"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "oncrawl" .
 
@@ -3910,7 +3946,7 @@ obot:agent-botify
     obot:robotsToken "Botify" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "192"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "194"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "botify" .
 
@@ -3927,7 +3963,7 @@ obot:agent-contentking
     obot:robotsToken "ContentKing" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "193"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "195"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "contentking" .
 
@@ -3944,7 +3980,7 @@ obot:agent-sistrix
     obot:robotsToken "SISTRIX" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "194"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "196"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "sistrix" .
 
@@ -3961,7 +3997,7 @@ obot:agent-serpstat
     obot:robotsToken "Serpstat" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "195"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "197"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "serpstat" .
 
@@ -3978,7 +4014,7 @@ obot:agent-spyfu
     obot:robotsToken "SpyFu" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "196"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "198"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "spyfu" .
 
@@ -3995,7 +4031,7 @@ obot:agent-meta-externalads
     obot:robotsToken "meta-externalads" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "197"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "199"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "meta-externalads" ;
     obot:userAgentExample "meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)" .
@@ -4013,7 +4049,7 @@ obot:agent-dataforseobot
     obot:robotsToken "DataForSeoBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "198"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "200"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "dataforseobot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; DataForSeoBot/1.0; +https://dataforseo.com/dataforseo-bot)" .
@@ -4031,7 +4067,7 @@ obot:agent-barkrowler
     obot:robotsToken "Barkrowler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "199"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "201"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "barkrowler" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; Barkrowler/0.9; +https://babbar.tech/crawler)" .
@@ -4049,7 +4085,7 @@ obot:agent-scrunchbot
     obot:robotsToken "Scrunchbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "200"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "202"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "scrunchbot" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Scrunchbot/1.0; +https://scrunchai.com/bots)" .
@@ -4067,7 +4103,7 @@ obot:agent-webxtrendbot
     obot:robotsToken "webXtrendBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "201"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "203"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "webxtrendbot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; webXtrendBot/1.1; +https://webxtrend.com/crawler)" .
@@ -4085,7 +4121,7 @@ obot:agent-serankingbacklinksbot
     obot:robotsToken "SERankingBacklinksBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "202"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "204"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "serankingbacklinksbot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; SERankingBacklinksBot/1.0; +https://seranking.com/backlinks-crawler)" .
@@ -4103,7 +4139,7 @@ obot:agent-awariobot
     obot:robotsToken "AwarioBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "203"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "205"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "awariobot" ;
     obot:userAgentPattern "awariosmartbot" ;
@@ -4123,7 +4159,7 @@ obot:agent-seojuice-searchbot
     obot:robotsToken "SEOJuice-SearchBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "204"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "206"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "seojuice-searchbot" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; SEOJuice-SearchBot/1.0; +https://seojuice.io/bot" .
@@ -4141,7 +4177,7 @@ obot:agent-trendictionbot
     obot:robotsToken "trendictionbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "205"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "207"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "trendictionbot" ;
     obot:userAgentExample "Mozilla/5.0 (Windows NT 10.0; Win64; x64; trendictionbot0.5.0; trendiction search; http://www.trendiction.de/bot; please let us know of any problems; web at trendiction.com) Gecko/20100101 Firefox/125.0" .
@@ -4159,7 +4195,7 @@ obot:agent-hubspot-crawler
     obot:robotsToken "HubSpot Crawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "206"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "208"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "hubspot crawler" ;
     obot:userAgentPattern "hubspot webcrawler" ;
@@ -4180,7 +4216,7 @@ obot:agent-brightedge
     obot:robotsToken "BrightEdge Crawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "207"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "209"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "brightedge crawler" ;
     obot:userAgentExample "BrightEdge Crawler/1.0 (crawler@brightedge.com)" .
@@ -4198,7 +4234,7 @@ obot:agent-se-ranking
     obot:robotsToken "SEBot-WA" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "208"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "210"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "sebot-wa" ;
     obot:userAgentExample "SEBot-WA" .
@@ -4216,7 +4252,7 @@ obot:agent-searchatlas
     obot:robotsToken "SearchAtlas" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "209"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "211"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "searchatlas" .
 
@@ -4233,7 +4269,7 @@ obot:agent-yextbot
     obot:robotsToken "YextBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "210"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "212"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "yextbot" .
 
@@ -4250,9 +4286,26 @@ obot:agent-accessiblewebbot
     obot:robotsToken "AccessibleWebBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "211"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "213"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "accessiblewebbot" .
+
+obot:agent-iisec
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "IISEC research scanner" ;
+    rdfs:comment "Research scanner from the Institute of Information Security, a graduate school in Yokohama. It sends a Chrome User-Agent that names the institute and publishes no scanner page" ;
+    obot:registryId "iisec" ;
+    obot:operator "Institute of Information Security" ;
+    obot:documentationUrl "https://www.iisec.ac.jp" ;
+    obot:category obot:category-security_scanner ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:respectsRobots "false"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "214"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "iisec.ac.jp" ;
+    obot:userAgentExample "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko, Yokohama Institute of Information Security  https://www.iisec.ac.jp) Chrome/124.0.0.0 Safari/537.36" .
 
 obot:agent-merchantsecurityscanner
     rdf:type owl:NamedIndividual ;
@@ -4266,7 +4319,7 @@ obot:agent-merchantsecurityscanner
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "212"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "215"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "merchantsecurityscanner" ;
     obot:userAgentExample "MerchantSecurityScanner/1.0 (+https://stri.pe/go/merchant-security-scanner)" .
@@ -4284,7 +4337,7 @@ obot:agent-tldwpbot
     obot:robotsToken "TLDWPBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "213"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "216"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "tldwpbot" ;
     obot:userAgentExample "TLDWPBot/1.0 (+https://tldwp.com/about.php)" .
@@ -4302,7 +4355,7 @@ obot:agent-bitsightbot
     obot:robotsToken "BitSightBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "214"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "217"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "bitsightbot" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.6312.86 Safari/537.36 BitSightBot/1.0" .
@@ -4320,7 +4373,7 @@ obot:agent-leakix
     obot:robotsToken "l9scan" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "215"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "218"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "l9scan" ;
     obot:userAgentExample "Mozilla/5.0 (l9scan/2.0.23e26393e2431313e2838313; +https://leakix.net)" .
@@ -4338,7 +4391,7 @@ obot:agent-modatscanner
     obot:robotsToken "ModatScanner" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "216"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "219"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "modatscanner" ;
     obot:userAgentExample "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)" .
@@ -4356,7 +4409,7 @@ obot:agent-umaibot
     obot:robotsToken "UmaiBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "217"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "220"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "umaibot" ;
     obot:userAgentExample "UmaiBot/1.0 (+https://umai.entelijan.com/methodology)" .
@@ -4373,7 +4426,7 @@ obot:agent-artex
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-14" ;
-    obot:matchPriority "218"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "221"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "artex-enrich/" .
 
@@ -4390,7 +4443,7 @@ obot:agent-nessus
     obot:robotsToken "Nessus" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "219"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "222"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "nessus" .
 
@@ -4407,7 +4460,7 @@ obot:agent-qualys
     obot:robotsToken "Qualys" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "220"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "223"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "qualys" .
 
@@ -4424,7 +4477,7 @@ obot:agent-shodan
     obot:robotsToken "Shodan" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "221"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "224"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "shodan" .
 
@@ -4441,7 +4494,7 @@ obot:agent-censys
     obot:robotsToken "Censys" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "222"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "225"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "censys" .
 
@@ -4458,7 +4511,7 @@ obot:agent-nmap
     obot:robotsToken "Nmap" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "223"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "226"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "nmap" .
 
@@ -4475,7 +4528,7 @@ obot:agent-zap
     obot:robotsToken "ZAP" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "224"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "227"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "zap/" .
 
@@ -4492,7 +4545,7 @@ obot:agent-burp
     obot:robotsToken "Burp" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "225"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "228"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "burp" .
 
@@ -4509,7 +4562,7 @@ obot:agent-nikto
     obot:robotsToken "Nikto" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "226"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "229"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "nikto" .
 
@@ -4526,7 +4579,7 @@ obot:agent-nuclei
     obot:robotsToken "Nuclei" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "227"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "230"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "nuclei" .
 
@@ -4543,7 +4596,7 @@ obot:agent-acunetix
     obot:robotsToken "Acunetix" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "228"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "231"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "acunetix" .
 
@@ -4560,7 +4613,7 @@ obot:agent-netsparker
     obot:robotsToken "Netsparker" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "229"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "232"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "netsparker" .
 
@@ -4577,7 +4630,7 @@ obot:agent-detectify
     obot:robotsToken "Detectify" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "230"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "233"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "detectify" .
 
@@ -4593,7 +4646,7 @@ obot:agent-paloalto-xpanse
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "231"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "234"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "palo alto networks" ;
     obot:userAgentExample "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity" .
@@ -4610,7 +4663,7 @@ obot:agent-recordedfuture
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "232"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "235"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "recordedfuture" ;
     obot:userAgentExample "RecordedFuture Global Inventory Crawler" .
@@ -4627,7 +4680,7 @@ obot:agent-cloudflare-security-center
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "233"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "236"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "developers.cloudflare.com/security-center" ;
     obot:userAgentExample "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)" .
@@ -4644,7 +4697,7 @@ obot:agent-virustotal-cloud
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "234"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "237"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "virustotalcloud" ;
     obot:userAgentExample "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 AppEngine-Google; (+http://code.google.com/appengine; appid: s~virustotalcloud)" .
@@ -4662,7 +4715,7 @@ obot:agent-intruder
     obot:robotsToken "Intruder" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "235"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "238"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "intruder" .
 
@@ -4678,7 +4731,7 @@ obot:agent-netcraft
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "236"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "239"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "netcraftsurveyagent" .
 
@@ -4694,7 +4747,7 @@ obot:agent-driftnet
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "237"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "240"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "internetmeasurement" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; InternetMeasurement/1.0; +https://internet-measurement.com/)" .
@@ -4712,7 +4765,7 @@ obot:agent-t3versionsbot
     obot:robotsToken "t3versionsBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "238"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "241"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "t3versionsbot" .
 
@@ -4728,7 +4781,7 @@ obot:agent-norma
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-14" ;
-    obot:matchPriority "239"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "242"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "norma/" .
 
@@ -4744,7 +4797,7 @@ obot:agent-python-requests
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "240"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "243"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "python-requests" .
 
@@ -4760,7 +4813,7 @@ obot:agent-python-urllib
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "241"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "244"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "python-urllib" .
 
@@ -4776,7 +4829,7 @@ obot:agent-python
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "242"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "245"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "python/" .
 
@@ -4793,7 +4846,7 @@ obot:agent-scrapy
     obot:robotsToken "Scrapy" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "243"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "246"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "scrapy" .
 
@@ -4809,7 +4862,7 @@ obot:agent-httpx
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "244"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "247"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "httpx" .
 
@@ -4825,7 +4878,7 @@ obot:agent-aiohttp
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "245"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "248"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "aiohttp" .
 
@@ -4841,7 +4894,7 @@ obot:agent-beautifulsoup
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "246"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "249"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "beautifulsoup" .
 
@@ -4857,7 +4910,7 @@ obot:agent-node-fetch
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "247"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "250"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "node-fetch" .
 
@@ -4873,7 +4926,7 @@ obot:agent-axios
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "248"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "251"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "axios/" .
 
@@ -4889,7 +4942,7 @@ obot:agent-got
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "249"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "252"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "got/" .
 
@@ -4905,7 +4958,7 @@ obot:agent-undici
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "250"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "253"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "undici" .
 
@@ -4921,7 +4974,7 @@ obot:agent-go-http-client
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "251"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "254"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "go-http-client" .
 
@@ -4938,7 +4991,7 @@ obot:agent-colly
     obot:robotsToken "Colly" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "252"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "255"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "colly" .
 
@@ -4954,7 +5007,7 @@ obot:agent-java
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "253"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "256"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "java/" ;
     obot:userAgentExample "Apache-HttpClient/5.3.1 (Java/25.0.4)" .
@@ -4971,7 +5024,7 @@ obot:agent-okhttp
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "254"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "257"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "okhttp" .
 
@@ -4987,7 +5040,7 @@ obot:agent-apache-httpclient
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "255"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "258"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "apache-httpclient/" .
 
@@ -5003,7 +5056,7 @@ obot:agent-jsoup
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "256"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "259"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "jsoup" .
 
@@ -5019,7 +5072,7 @@ obot:agent-guzzlehttp
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "257"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "260"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "guzzlehttp" .
 
@@ -5035,7 +5088,7 @@ obot:agent-php
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "258"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "261"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "php/" .
 
@@ -5051,7 +5104,7 @@ obot:agent-ruby
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "259"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "262"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "ruby/" .
 
@@ -5067,7 +5120,7 @@ obot:agent-faraday
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "260"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "263"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "faraday" .
 
@@ -5082,7 +5135,7 @@ obot:agent-mechanize
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "261"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "264"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "mechanize" .
 
@@ -5099,7 +5152,7 @@ obot:agent-nutch
     obot:robotsToken "Nutch" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "262"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "265"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "nutch" .
 
@@ -5115,7 +5168,7 @@ obot:agent-grub
     obot:robotsToken "grub-client" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "263"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "266"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "grub-client" .
 
@@ -5131,7 +5184,7 @@ obot:agent-crawl4ai
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "264"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "267"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "crawl4ai" .
 
@@ -5147,7 +5200,7 @@ obot:agent-deno
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "265"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "268"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "deno/" .
 
@@ -5163,7 +5216,7 @@ obot:agent-headlesschrome
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "266"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "269"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "headlesschrome" .
 
@@ -5179,7 +5232,7 @@ obot:agent-puppeteer
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "267"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "270"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "puppeteer" .
 
@@ -5195,7 +5248,7 @@ obot:agent-playwright
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "268"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "271"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "playwright" .
 
@@ -5211,7 +5264,7 @@ obot:agent-selenium
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "269"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "272"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "selenium" .
 
@@ -5227,7 +5280,7 @@ obot:agent-phantomjs
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "270"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "273"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "phantomjs" .
 
@@ -5243,7 +5296,7 @@ obot:agent-splash
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "271"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "274"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "splash" .
 
@@ -5259,7 +5312,7 @@ obot:agent-browserless
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "272"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "275"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "browserless" .
 
@@ -5275,7 +5328,7 @@ obot:agent-browserbase
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "273"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "276"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "browserbase" .
 
@@ -5292,7 +5345,7 @@ obot:agent-bnf-bot
     obot:robotsToken "bnf.fr_bot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "274"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "277"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "bnf.fr_bot" .
 
@@ -5308,7 +5361,7 @@ obot:agent-loc-web-archiving
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "275"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "278"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "loc.gov/programs/web-archiving" .
 
@@ -5325,7 +5378,7 @@ obot:agent-ia-archiver
     obot:robotsToken "ia_archiver" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "276"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "279"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "ia_archiver" .
 
@@ -5342,7 +5395,7 @@ obot:agent-archive-org-bot
     obot:robotsToken "archive.org_bot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "277"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "280"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "archive.org_bot" .
 
@@ -5359,7 +5412,7 @@ obot:agent-wayback
     obot:robotsToken "Wayback" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "278"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "281"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "wayback" .
 
@@ -5376,7 +5429,7 @@ obot:agent-heritrix
     obot:robotsToken "Heritrix" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "279"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "282"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "heritrix" .
 
@@ -5393,9 +5446,80 @@ obot:agent-brozzler
     obot:robotsToken "Brozzler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "280"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "283"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "brozzler" .
+
+obot:agent-qcbot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "QUIC.cloud Bot" ;
+    rdfs:comment "Fetches a QUIC.cloud customer's own pages and images for the optimization services enabled in the LiteSpeed Cache plugin" ;
+    obot:registryId "qcbot" ;
+    obot:operator "QUIC.cloud" ;
+    obot:documentationUrl "https://docs.quic.cloud/services/qcbot/" ;
+    obot:category obot:category-fetcher ;
+    obot:trigger obot:trigger-configured ;
+    obot:robotsToken "qcbot" ;
+    obot:respectsRobots "false"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "284"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "qcbot/" ;
+    obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; qcbot/1.0; +http://quic.cloud/bot.html) Chrome/112.0.0.0 Safari/537.36" .
+
+obot:agent-akkoma
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "Akkoma" ;
+    rdfs:comment "An Akkoma server fetching link previews for a post" ;
+    obot:registryId "akkoma" ;
+    obot:operator "Open Source" ;
+    obot:documentationUrl "https://akkoma.social" ;
+    obot:category obot:category-fetcher ;
+    obot:trigger obot:trigger-user ;
+    obot:respectsRobots "false"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "285"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "akkoma " ;
+    obot:userAgentExample "Akkoma 3.9.3-0-g9d7c877; https://social.example <admin@social.example>, Akkoma 3.9.3-0-g9d7c877; https://social.example <admin@social.example>; Bot" .
+
+obot:agent-arenaunfurlbot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "ArenaUnfurlBot" ;
+    rdfs:comment "Fetches link previews for Arena, an AI model comparison site" ;
+    obot:registryId "arenaunfurlbot" ;
+    obot:operator "Arena" ;
+    obot:documentationUrl "https://arena.ai" ;
+    obot:category obot:category-fetcher ;
+    obot:trigger obot:trigger-user ;
+    obot:robotsToken "ArenaUnfurlBot" ;
+    obot:respectsRobots "false"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "286"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "arenaunfurlbot" ;
+    obot:userAgentExample "ArenaUnfurlBot/1.0 (Link preview bot for AI model comparison platform; +https://arena.ai) Mozilla/5.0 (compatible)" .
+
+obot:agent-ezoicbot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "EzoicBot" ;
+    rdfs:comment "Ezoic's crawler, which reads publisher pages for its ad platform, including checks that a site's Ezoic integration works. It honors robots.txt" ;
+    obot:registryId "ezoicbot" ;
+    obot:operator "Ezoic" ;
+    obot:documentationUrl "https://www.ezoic.com/bot/" ;
+    obot:category obot:category-fetcher ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "EzoicBot" ;
+    obot:respectsRobots "true"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "287"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "ezoicbot" ;
+    obot:userAgentExample "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.85 Safari/537.36 X-Middleton/1 (compatible; EzoicBot-IntegrationCheck; +https://www.ezoic.com/bot/)" .
 
 obot:agent-curlshipbot
     rdf:type owl:NamedIndividual ;
@@ -5410,7 +5534,7 @@ obot:agent-curlshipbot
     obot:robotsToken "CurlShipBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "281"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "288"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "curlshipbot" ;
     obot:userAgentExample "CurlShipBot/1.0 (+https://curlship.com)" .
@@ -5428,7 +5552,7 @@ obot:agent-criteobot
     obot:robotsToken "CriteoBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "282"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "289"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "criteobot" .
 
@@ -5445,7 +5569,7 @@ obot:agent-taboolabot
     obot:robotsToken "Taboolabot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "283"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "290"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "taboolabot" .
 
@@ -5461,7 +5585,7 @@ obot:agent-opengraph-io
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "284"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "291"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "opengraph.io" ;
     obot:userAgentExample "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 (compatible; OpenGraph.io/1.1; +https://opengraph.io/)" .
@@ -5479,7 +5603,7 @@ obot:agent-findfiles-linkchecker
     obot:robotsToken "FindFiles.net-LinkChecker" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "285"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "292"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "findfiles.net-linkchecker" ;
     obot:userAgentExample "FindFiles.net-LinkChecker/1.1 https://findfiles.net/bot" .
@@ -5497,7 +5621,7 @@ obot:agent-findfiles-bot
     obot:robotsToken "FindFiles.net" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "286"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "293"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "findfiles.net/" ;
     obot:userAgentPattern "findfiles.net-faviconfetcher" ;
@@ -5516,7 +5640,7 @@ obot:agent-hstspreload-bot
     obot:robotsToken "hstspreload-bot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "287"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "294"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "hstspreload-bot" ;
     obot:userAgentExample "hstspreload-bot" .
@@ -5533,7 +5657,7 @@ obot:agent-google-messages
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "288"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "295"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "googlemessages" ;
     obot:userAgentExample "GoogleMessages/20.2 facebookexternalhit/1.1 Facebot Twitterbot/1.0" .
@@ -5551,7 +5675,7 @@ obot:agent-facebookexternalhit
     obot:robotsToken "facebookexternalhit" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "289"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "296"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "facebookexternalhit" ;
     obot:verificationMethod obot:method-asn ;
@@ -5576,7 +5700,7 @@ obot:agent-facebot
     obot:robotsToken "Facebot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-09-22" ;
-    obot:matchPriority "290"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "297"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "facebot" .
 
@@ -5593,7 +5717,7 @@ obot:agent-twitterbot
     obot:robotsToken "Twitterbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "291"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "298"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "twitterbot" ;
     obot:verificationMethod obot:method-reverse-dns ;
@@ -5613,7 +5737,7 @@ obot:agent-linkedinbot
     obot:robotsToken "LinkedInBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "292"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "299"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "linkedinbot" ;
     obot:userAgentExample "LinkedInBot/1.0 (compatible; Mozilla/5.0; Apache-HttpClient +http://www.linkedin.com)" ;
@@ -5633,7 +5757,7 @@ obot:agent-slackbot
     obot:robotsToken "Slackbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "293"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "300"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "slackbot" .
 
@@ -5650,7 +5774,7 @@ obot:agent-telegrambot
     obot:robotsToken "TelegramBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "294"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "301"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "telegrambot" .
 
@@ -5667,7 +5791,7 @@ obot:agent-whatsapp
     obot:robotsToken "WhatsApp" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "295"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "302"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "whatsapp" .
 
@@ -5684,7 +5808,7 @@ obot:agent-discordbot
     obot:robotsToken "Discordbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "296"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "303"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "discordbot" .
 
@@ -5701,7 +5825,7 @@ obot:agent-pinterestbot
     obot:robotsToken "Pinterest" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "297"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "304"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "pinterest" ;
     obot:verificationMethod obot:method-reverse-dns ;
@@ -5720,7 +5844,7 @@ obot:agent-tumblr
     obot:robotsToken "Tumblr" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "298"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "305"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "tumblr" .
 
@@ -5737,7 +5861,7 @@ obot:agent-reddit
     obot:robotsToken "Redditbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "299"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "306"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "reddit" .
 
@@ -5754,7 +5878,7 @@ obot:agent-embedly
     obot:robotsToken "Embedly" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "300"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "307"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "embedly" .
 
@@ -5771,7 +5895,7 @@ obot:agent-iframely
     obot:robotsToken "Iframely" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "301"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "308"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "iframely" .
 
@@ -5788,7 +5912,7 @@ obot:agent-adsbot-google
     obot:robotsToken "AdsBot-Google" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "302"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "309"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "adsbot-google" ;
     obot:userAgentExample "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.52 Mobile Safari/537.36 (compatible; AdsBot-Google-Mobile; +http://www.google.com/mobile/adsbot.html)" .
@@ -5806,7 +5930,7 @@ obot:agent-stripebot
     obot:robotsToken "Stripebot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "303"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "310"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "stripebot" ;
     obot:userAgentExample "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 (Stripebot/1.0; +https://docs.stripe.com/stripebot-crawler)" .
@@ -5824,7 +5948,7 @@ obot:agent-google-read-aloud
     obot:robotsToken "Google-Read-Aloud" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "304"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "311"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-read-aloud" ;
     obot:userAgentExample "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)" .
@@ -5842,7 +5966,7 @@ obot:agent-google-safety
     obot:robotsToken "Google-Safety" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "305"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "312"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-safety" ;
     obot:userAgentExample "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.96 Mobile Safari/537.36 (compatible; Google-Safety; +http://www.google.com/bot.html)" .
@@ -5860,7 +5984,7 @@ obot:agent-oai-adsbot
     obot:robotsToken "OAI-AdsBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "306"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "313"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "oai-adsbot" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-AdsBot/1.0; +https://openai.com/adsbot" .
@@ -5878,7 +6002,7 @@ obot:agent-kakaobot
     obot:robotsToken "KakaoBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "307"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "314"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "kakaobot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; KakaoBot/1.0; +https://cs.kakao.com/helps_html/1073213012)" .
@@ -5896,7 +6020,7 @@ obot:agent-meta-externalhit
     obot:robotsToken "Meta-ExternalHit" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "308"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "315"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "meta-externalhit" .
 
@@ -5913,7 +6037,7 @@ obot:agent-facebookcatalog
     obot:robotsToken "facebookcatalog" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "309"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "316"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "facebookcatalog/" .
 
@@ -5930,7 +6054,7 @@ obot:agent-slack-imgproxy
     obot:robotsToken "Slack-ImgProxy" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "310"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "317"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "slack-imgproxy" .
 
@@ -5946,7 +6070,7 @@ obot:agent-skypeuripreview
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "311"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "318"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "skypeuripreview" .
 
@@ -5963,7 +6087,7 @@ obot:agent-bingpreview
     obot:robotsToken "BingPreview" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "312"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "319"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "bingpreview/" .
 
@@ -5980,7 +6104,7 @@ obot:agent-microsoftpreview
     obot:robotsToken "MicrosoftPreview" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "313"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "320"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "microsoftpreview/" .
 
@@ -5997,7 +6121,7 @@ obot:agent-snap-url-preview
     obot:robotsToken "Snap URL Preview Service" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "314"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "321"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "snap url preview service" .
 
@@ -6014,7 +6138,7 @@ obot:agent-keybasebot
     obot:robotsToken "KeybaseBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "315"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "322"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "keybasebot" .
 
@@ -6030,7 +6154,7 @@ obot:agent-mastodon
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "316"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "323"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "mastodon/" ;
     obot:userAgentExample "http.rb/5.1.1 (Mastodon/4.1.3; +https://mastodon.example/) Bot" .
@@ -6048,7 +6172,7 @@ obot:agent-summalybot
     obot:robotsToken "SummalyBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "317"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "324"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "summalybot" .
 
@@ -6064,7 +6188,7 @@ obot:agent-tiktokspider
     obot:robotsToken "TikTokSpider" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "318"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "325"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "tiktokspider" ;
     obot:userAgentExample "Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; TikTokSpider; ttspider-feedback@tiktok.com)" .
@@ -6081,7 +6205,7 @@ obot:agent-nextcloud
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "319"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "326"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "nextcloud-server-crawler" ;
     obot:userAgentPattern "nextcloud-news" .
@@ -6098,7 +6222,7 @@ obot:agent-wordpress-site
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "320"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "327"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "wordpress/" .
 
@@ -6114,7 +6238,7 @@ obot:agent-google-web-preview
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "321"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "328"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google web preview" ;
     obot:userAgentPattern "google-pagerenderer" .
@@ -6131,7 +6255,7 @@ obot:agent-google-favicon
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "322"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "329"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google favicon" .
 
@@ -6147,7 +6271,7 @@ obot:agent-googleimageproxy
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "323"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "330"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "googleimageproxy" .
 
@@ -6163,7 +6287,7 @@ obot:agent-google-cws
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "324"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "331"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-cws" .
 
@@ -6179,7 +6303,7 @@ obot:agent-google-pinpoint
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "325"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "332"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-pinpoint" .
 
@@ -6195,7 +6319,7 @@ obot:agent-google-site-verification
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "326"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "333"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-site-verification" .
 
@@ -6211,7 +6335,7 @@ obot:agent-googleassociationservice
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "327"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "334"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "googleassociationservice" .
 
@@ -6227,7 +6351,7 @@ obot:agent-aasa-bot
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "328"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "335"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "aasa-bot" .
 
@@ -6244,7 +6368,7 @@ obot:agent-apis-google
     obot:robotsToken "APIs-Google" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "329"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "336"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "apis-google" .
 
@@ -6261,7 +6385,7 @@ obot:agent-duplexweb-google
     obot:robotsToken "DuplexWeb-Google" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "330"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "337"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "duplexweb-google" .
 
@@ -6276,7 +6400,7 @@ obot:agent-google-xrawler
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "331"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "338"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-xrawler" .
 
@@ -6291,7 +6415,7 @@ obot:agent-google-physicalweb
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "332"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "339"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-physicalweb" .
 
@@ -6308,7 +6432,7 @@ obot:agent-mediapartners-google
     obot:robotsToken "Mediapartners-Google" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "333"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "340"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "mediapartners-google" .
 
@@ -6324,7 +6448,7 @@ obot:agent-google-ads-landing
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "334"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "341"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-adwords-instant" ;
     obot:userAgentPattern "google-display-ads-bot" ;
@@ -6343,7 +6467,7 @@ obot:agent-amazonadbot
     obot:robotsToken "AmazonAdBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "335"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "342"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "amazonadbot" .
 
@@ -6360,7 +6484,7 @@ obot:agent-integral-ad-science
     obot:robotsToken "ias_crawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "336"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "343"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "ias_crawler" .
 
@@ -6377,7 +6501,7 @@ obot:agent-safednsbot
     obot:robotsToken "SafeDNSBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "337"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "344"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "safednsbot" .
 
@@ -6393,7 +6517,7 @@ obot:agent-curl
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "338"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "345"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "curl/" .
 
@@ -6409,7 +6533,7 @@ obot:agent-wget
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "339"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "346"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "wget/" .
 
@@ -6425,7 +6549,7 @@ obot:agent-libwww-perl
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "340"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "347"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "libwww-perl" .
 
@@ -6441,7 +6565,7 @@ obot:agent-lwp
     obot:trigger obot:trigger-varies ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "341"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "348"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "lwp-" .
 
@@ -6458,9 +6582,27 @@ obot:agent-httrack
     obot:robotsToken "HTTrack" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "342"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "349"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "httrack" .
+
+obot:agent-wellknownbot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "WellknownBot" ;
+    rdfs:comment "Reads agent cards and checks that declared MCP and agent endpoints respond, for Wellknown's index of agent capabilities. It honors robots.txt" ;
+    obot:registryId "wellknownbot" ;
+    obot:operator "Wellknown" ;
+    obot:documentationUrl "https://wellknown.network/bot" ;
+    obot:category obot:category-monitoring ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "WellknownBot" ;
+    obot:respectsRobots "true"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "350"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "wellknownbot" ;
+    obot:userAgentExample "WellknownBot/0.1 (+https://wellknown.network/bot)" .
 
 obot:agent-sealkeeperbot
     rdf:type owl:NamedIndividual ;
@@ -6475,7 +6617,7 @@ obot:agent-sealkeeperbot
     obot:robotsToken "SealKeeperBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "343"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "351"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "sealkeeperbot" ;
     obot:userAgentExample "SealKeeperBot/1.0 (+https://sealkeeper.run/checks)" .
@@ -6492,7 +6634,7 @@ obot:agent-webdecoysitehealth
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "344"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "352"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "webdecoysitehealth" ;
     obot:userAgentExample "WebDecoySiteHealth/1.0 (+https://webdecoy.com; internal weekly link check)" .
@@ -6510,7 +6652,7 @@ obot:agent-solvedearthlivenessbot
     obot:robotsToken "SolvedEarthLivenessBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "345"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "353"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "solvedearthlivenessbot" ;
     obot:userAgentExample "SolvedEarthLivenessBot/1.0 (+https://solved.earth/docs)" .
@@ -6528,7 +6670,7 @@ obot:agent-truetierbot
     obot:robotsToken "TrueTierBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "346"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "354"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "truetierbot" ;
     obot:userAgentExample "TrueTierBot/1.0 (+https://www.truetier.app/page.php?p=about)" .
@@ -6546,7 +6688,7 @@ obot:agent-webdecoybot
     obot:robotsToken "WebDecoyBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-08-20" ;
-    obot:matchPriority "347"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "355"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://bot.webdecoy.com"^^xsd:anyURI ;
     obot:userAgentPattern "webdecoybot" ;
@@ -6565,7 +6707,7 @@ obot:agent-uptimerobot
     obot:robotsToken "UptimeRobot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "348"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "356"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "uptimerobot" ;
     obot:verificationMethod obot:method-ip-ranges ;
@@ -6590,7 +6732,7 @@ obot:agent-pingdom
     obot:robotsToken "Pingdom" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "349"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "357"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "pingdom" ;
     obot:verificationMethod obot:method-ip-ranges ;
@@ -6618,7 +6760,7 @@ obot:agent-statuscake
     obot:robotsToken "StatusCake" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "350"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "358"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "statuscake" .
 
@@ -6635,7 +6777,7 @@ obot:agent-better-uptime
     obot:robotsToken "Better Uptime" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "351"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "359"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "betteruptime" .
 
@@ -6652,7 +6794,7 @@ obot:agent-datadog-synthetics
     obot:robotsToken "Datadog" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "352"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "360"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "datadog" ;
     obot:verificationMethod obot:method-ip-ranges ;
@@ -6677,7 +6819,7 @@ obot:agent-newrelic
     obot:robotsToken "NewRelic" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "353"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "361"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "newrelic" .
 
@@ -6694,7 +6836,7 @@ obot:agent-site24x7
     obot:robotsToken "Site24x7" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "354"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "362"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "site24x7" .
 
@@ -6711,7 +6853,7 @@ obot:agent-freshping
     obot:robotsToken "Freshping" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "355"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "363"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "freshping" .
 
@@ -6728,7 +6870,7 @@ obot:agent-hetrixtools
     obot:robotsToken "HetrixTools" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "356"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "364"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "hetrixtools" .
 
@@ -6745,7 +6887,7 @@ obot:agent-nodeping
     obot:robotsToken "NodePing" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "357"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "365"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "nodeping" .
 
@@ -6762,7 +6904,7 @@ obot:agent-gtmetrix
     obot:robotsToken "GTmetrix" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-09-22" ;
-    obot:matchPriority "358"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "366"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "gtmetrix" .
 
@@ -6779,7 +6921,7 @@ obot:agent-chrome-lighthouse
     obot:robotsToken "Chrome-Lighthouse" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-09-22" ;
-    obot:matchPriority "359"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "367"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "chrome-lighthouse" ;
     obot:userAgentPattern "google page speed" .
@@ -6796,7 +6938,7 @@ obot:agent-google-structured-data-testing-tool
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "360"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "368"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-structured-data-testing-tool" .
 
@@ -6812,7 +6954,7 @@ obot:agent-google-search-console
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "361"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "369"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google search console" .
 
@@ -6827,7 +6969,7 @@ obot:agent-google-certificates-bridge
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "362"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "370"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-certificates-bridge" .
 
@@ -6843,7 +6985,7 @@ obot:agent-google-cloud-monitoring
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "363"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "371"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "googlestackdrivermonitoring" .
 
@@ -6859,7 +7001,7 @@ obot:agent-azure-app-insights
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "364"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "372"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "appinsights" .
 
@@ -6875,7 +7017,7 @@ obot:agent-route53-health-check
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "365"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "373"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "amazon route 53 health check service" .
 
@@ -6891,7 +7033,7 @@ obot:agent-webpagetest
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "366"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "374"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "ptst/" .
 
@@ -6907,7 +7049,7 @@ obot:agent-2ip-bot
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "367"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "375"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "2ip bot" .
 
@@ -6922,7 +7064,7 @@ obot:agent-abevalbot
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "368"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "376"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "abevalbot" .
 
@@ -6937,7 +7079,7 @@ obot:agent-hanaleibot
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "369"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "377"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "hanaleibot" .
 
@@ -6952,7 +7094,7 @@ obot:agent-pomothy-bot
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "370"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "378"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "pomothy-bot" .
 
@@ -6969,7 +7111,7 @@ obot:agent-openbeatbot
     obot:robotsToken "OpenBeatBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "371"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "379"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "openbeatbot" ;
     obot:userAgentExample "OpenBeatBot/1.0 (+https://openbeat.io/about#bot)" .
@@ -6987,7 +7129,7 @@ obot:agent-andifeedbot
     obot:robotsToken "AndiFeedBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "372"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "380"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "andifeedbot" .
 
@@ -7004,7 +7146,7 @@ obot:agent-librarianbot
     obot:robotsToken "LibrarianBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "373"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "381"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "librarianbot" ;
     obot:userAgentExample "LibrarianBot/1.0 (+https://apps.geniofab.com/librarian/bot)" .
@@ -7022,7 +7164,7 @@ obot:agent-oursignal
     obot:robotsToken "oursignal" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "374"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "382"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "oursignal/" ;
     obot:userAgentExample "oursignal/1.0 (+https://oursignal.com/bot)" .
@@ -7040,7 +7182,7 @@ obot:agent-feedly
     obot:robotsToken "Feedly" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "375"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "383"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "feedly" .
 
@@ -7057,7 +7199,7 @@ obot:agent-livelapbot
     obot:robotsToken "LivelapBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "376"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "384"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "livelapbot" ;
     obot:userAgentExample "LivelapBot/0.2 (http://site.livelap.com/crawler)" .
@@ -7075,7 +7217,7 @@ obot:agent-feedspot
     obot:robotsToken "Feedspot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "377"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "385"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "feedspot" .
 
@@ -7092,7 +7234,7 @@ obot:agent-feedfetcher-google
     obot:robotsToken "FeedFetcher-Google" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-09-22" ;
-    obot:matchPriority "378"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "386"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "feedfetcher" .
 
@@ -7109,7 +7251,7 @@ obot:agent-newsblur
     obot:robotsToken "NewsBlur" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "379"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "387"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "newsblur" .
 
@@ -7126,7 +7268,7 @@ obot:agent-inoreader
     obot:robotsToken "Inoreader" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "380"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "388"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "inoreader" .
 
@@ -7143,7 +7285,7 @@ obot:agent-theoldreader
     obot:robotsToken "The Old Reader" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "381"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "389"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "theoldreader" .
 
@@ -7160,7 +7302,7 @@ obot:agent-feedbin
     obot:robotsToken "Feedbin" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "382"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "390"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "feedbin" .
 
@@ -7177,7 +7319,7 @@ obot:agent-miniflux
     obot:robotsToken "Miniflux" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "383"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "391"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "miniflux" .
 
@@ -7194,7 +7336,7 @@ obot:agent-freshrss
     obot:robotsToken "FreshRSS" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "384"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "392"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "freshrss" .
 
@@ -7211,7 +7353,7 @@ obot:agent-commafeed
     obot:robotsToken "CommaFeed" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "385"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "393"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "commafeed" .
 
@@ -7227,7 +7369,7 @@ obot:agent-google-producer
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "386"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "394"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "googleproducer" .
 
@@ -7244,7 +7386,7 @@ obot:agent-feeder-co
     obot:robotsToken "Feeder" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "387"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "395"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "feeder.co" .
 
@@ -7260,7 +7402,7 @@ obot:agent-rssbot
     obot:trigger obot:trigger-configured ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "388"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "396"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "rssbot/" .
 
@@ -7276,7 +7418,7 @@ obot:agent-hatena
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "389"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "397"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "hatena" .
 
@@ -7291,9 +7433,135 @@ obot:agent-newsai
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "390"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "398"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "newsai/" .
+
+obot:agent-kaupr
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "Kaupr" ;
+    rdfs:comment "Records which technologies a website uses and details about the company behind it, for Kaupr's company data" ;
+    obot:registryId "kaupr" ;
+    obot:operator "Kaupr" ;
+    obot:documentationUrl "https://kaupr.com/about/crawler" ;
+    obot:category obot:category-commercial_scraper ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "Kaupr" ;
+    obot:respectsRobots "false"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "399"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "kaupr/" ;
+    obot:userAgentExample "Mozilla/5.0 (compatible; Kaupr/1.0; +https://kaupr.com/about/crawler)" .
+
+obot:agent-stratadb-bot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "StrataDB-Bot" ;
+    rdfs:comment "Collects public pages for StrataDB's database of companies, their technology and their vendors. It honors robots.txt" ;
+    obot:registryId "stratadb-bot" ;
+    obot:operator "StrataDB" ;
+    obot:documentationUrl "https://stratadb.io/bot" ;
+    obot:category obot:category-commercial_scraper ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "StrataDB-Bot" ;
+    obot:respectsRobots "true"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "400"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "stratadb-bot" ;
+    obot:userAgentExample "StrataDB-Bot/0.1 (+https://stratadb.io/bot)" .
+
+obot:agent-quantcastbot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "Quantcastbot" ;
+    rdfs:comment "Quantcast's ad crawler. It reads page content for audience targeting, honoring robots.txt, and checks ad landing pages, ignoring it" ;
+    obot:registryId "quantcastbot" ;
+    obot:operator "Quantcast" ;
+    obot:documentationUrl "https://www.quantcast.com/bot" ;
+    obot:category obot:category-commercial_scraper ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "Quantcastbot" ;
+    obot:respectsRobots "false"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "401"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "quantcastbot" ;
+    obot:userAgentExample "Quantcastbot/2.0 (+http://www.quantcast.com/bot)" .
+
+obot:agent-chainofsalebot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "chainofsalebot" ;
+    rdfs:comment "Reads the ads.txt, app-ads.txt and sellers.json files that ad sellers publish, for chainofsale's ad supply chain reports. It honors robots.txt" ;
+    obot:registryId "chainofsalebot" ;
+    obot:operator "chainofsale" ;
+    obot:documentationUrl "https://chainofsale.com/crawler/" ;
+    obot:category obot:category-commercial_scraper ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "chainofsalebot" ;
+    obot:respectsRobots "true"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "402"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "chainofsalebot" ;
+    obot:userAgentExample "chainofsalebot/0.1 (+https://chainofsale.com/crawler/)" .
+
+obot:agent-stackscopebot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "StackScopeBot" ;
+    rdfs:comment "Finds newly launched business websites for FirstSited, formerly StackScope" ;
+    obot:registryId "stackscopebot" ;
+    obot:operator "FirstSited" ;
+    obot:documentationUrl "https://stackscope.dev/bot" ;
+    obot:category obot:category-commercial_scraper ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "StackScopeBot" ;
+    obot:respectsRobots "false"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "403"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "stackscopebot" ;
+    obot:userAgentExample "Mozilla/5.0 (compatible; StackScopeBot/1.0; +https://stackscope.dev/bot)" .
+
+obot:agent-ousanbot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "OusanBot" ;
+    rdfs:comment "Visits a site's home page about once a week to record its server, technologies and certificate for Ousan's website profiles" ;
+    obot:registryId "ousanbot" ;
+    obot:operator "Ousan" ;
+    obot:documentationUrl "https://ousan.io/bot" ;
+    obot:category obot:category-commercial_scraper ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "OusanBot" ;
+    obot:respectsRobots "false"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "404"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "ousanbot" ;
+    obot:userAgentExample "Mozilla/5.0 (compatible; OusanBot/1.0; +https://ousan.io/bot)" .
+
+obot:agent-techleadsbot
+    rdf:type owl:NamedIndividual ;
+    rdf:type obot:Crawler ;
+    rdfs:label "TechLeadsBot" ;
+    rdfs:comment "Reads a site's home page and up to three linked pages for TechLeads, a directory of the technologies websites use. It honors robots.txt" ;
+    obot:registryId "techleadsbot" ;
+    obot:operator "TechLeads" ;
+    obot:documentationUrl "https://techleads.fyi/bot" ;
+    obot:category obot:category-commercial_scraper ;
+    obot:trigger obot:trigger-autonomous ;
+    obot:robotsToken "TechLeadsBot" ;
+    obot:respectsRobots "true"^^xsd:boolean ;
+    obot:addedOn "2026-12-06" ;
+    obot:matchPriority "405"^^xsd:nonNegativeInteger ;
+    obot:hasPublishedVerification "false"^^xsd:boolean ;
+    obot:userAgentPattern "techleadsbot" ;
+    obot:userAgentExample "Mozilla/5.0 (compatible; TechLeadsBot/1.0; +https://techleads.fyi/bot)" .
 
 obot:agent-hiddentiesresearchbot
     rdf:type owl:NamedIndividual ;
@@ -7308,7 +7576,7 @@ obot:agent-hiddentiesresearchbot
     obot:robotsToken "HiddenTiesResearchBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "391"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "406"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "hiddentiesresearchbot" ;
     obot:userAgentExample "HiddenTiesResearchBot/1.0 (+https://hiddenties.com)" .
@@ -7326,7 +7594,7 @@ obot:agent-trustedbypeoplebot
     obot:robotsToken "TrustedByPeople.com Bot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "392"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "407"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "trustedbypeople" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; TrustedByPeople.com Bot/1.0; +https://trustedbypeople.com/bot)" .
@@ -7344,7 +7612,7 @@ obot:agent-launchmicbot
     obot:robotsToken "LaunchMicBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "393"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "408"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "launchmicbot" ;
     obot:userAgentExample "LaunchMicBot/1.0 (+https://launchmic.com)" .
@@ -7362,7 +7630,7 @@ obot:agent-uncoveredlistbot
     obot:robotsToken "UncoveredListBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-03" ;
-    obot:matchPriority "394"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "409"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "uncoveredlistbot" ;
     obot:userAgentExample "UncoveredListBot/1.0 (+https://uncoveredlist.com/bot)" .
@@ -7380,7 +7648,7 @@ obot:agent-zoominfobot
     obot:robotsToken "ZoominfoBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "395"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "410"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "zoominfobot" .
 
@@ -7397,7 +7665,7 @@ obot:agent-solvedearthpricebot
     obot:robotsToken "SolvedEarthPriceBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "396"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "411"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "solvedearthpricebot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; SolvedEarthPriceBot/2.0; +https://solved.earth)" .
@@ -7415,7 +7683,7 @@ obot:agent-opensourcefinderbot
     obot:robotsToken "OpenSourceFinderBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "397"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "412"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "opensourcefinderbot" ;
     obot:userAgentExample "OpenSourceFinderBot/1.0 (+https://findopensources.com; contact@findopensources.com)" .
@@ -7433,7 +7701,7 @@ obot:agent-tphotobot
     obot:robotsToken "tphotobot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "398"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "413"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "tphotobot" ;
     obot:userAgentExample "tphotobot/0.1 (+https://crawler.estidraft.com/bot)" .
@@ -7451,7 +7719,7 @@ obot:agent-bangobot
     obot:robotsToken "BangoBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "399"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "414"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "bangobot" ;
     obot:userAgentExample "BangoBot/0.1 (+https://bango-api.jp/contact)" .
@@ -7469,7 +7737,7 @@ obot:agent-kamatabot
     obot:robotsToken "KamataBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "400"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "415"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "kamatabot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; KamataBot/1.0; +https://api.kamata.ai/bot)" .
@@ -7487,7 +7755,7 @@ obot:agent-boehmbot
     obot:robotsToken "BoehmBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "401"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "416"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "boehmbot" ;
     obot:userAgentExample "BoehmBot/1.0 (+https://boehm.systems/bot)" .
@@ -7505,7 +7773,7 @@ obot:agent-pipericbot
     obot:robotsToken "PipericBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "402"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "417"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "pipericbot" ;
     obot:userAgentExample "PipericBot/1.0 (+https://piperic.com/bot)" .
@@ -7523,7 +7791,7 @@ obot:agent-pandalytics
     obot:robotsToken "Pandalytics" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "403"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "418"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "pandalytics" ;
     obot:userAgentExample "Pandalytics/2.0 (+https://domainsbot.com/network-crawler-pandalytics-kdc68dhsbd/)" .
@@ -7541,7 +7809,7 @@ obot:agent-spiderling
     obot:robotsToken "SpiderLing" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-17" ;
-    obot:matchPriority "404"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "419"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "spiderling" ;
     obot:userAgentPattern "sketchengine" ;
@@ -7560,7 +7828,7 @@ obot:agent-netapi
     obot:robotsToken "NetAPI" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-17" ;
-    obot:matchPriority "405"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "420"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "netapi/" ;
     obot:userAgentExample "NetAPI/1.1 (+https://netapi.com/bot.html)" .
@@ -7578,7 +7846,7 @@ obot:agent-anticlonebot
     obot:robotsToken "AntiCloneBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-17" ;
-    obot:matchPriority "406"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "421"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "anticlonebot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; AntiCloneBot/0.1; finds copies of online shops and fake shops; no login, no orders; contact: support@anticlone.de) radar; +https://anticlone.de/bot" .
@@ -7595,7 +7863,7 @@ obot:agent-terncrawler
     obot:robotsToken "TernCrawler" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-16" ;
-    obot:matchPriority "407"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "422"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "terncrawler" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; TernCrawler/1.0)" .
@@ -7613,7 +7881,7 @@ obot:agent-diffbot
     obot:robotsToken "Diffbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "408"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "423"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "diffbot" .
 
@@ -7630,7 +7898,7 @@ obot:agent-import-io
     obot:robotsToken "Import.io" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "409"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "424"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "import.io" .
 
@@ -7647,7 +7915,7 @@ obot:agent-bright-data
     obot:robotsToken "BrightData" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "410"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "425"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "brightdata" ;
     obot:userAgentPattern "luminati" .
@@ -7665,7 +7933,7 @@ obot:agent-brightbot
     obot:robotsToken "Brightbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "411"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "426"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "brightbot" ;
     obot:userAgentExample "Brightbot 1.0" .
@@ -7683,7 +7951,7 @@ obot:agent-cloudflare-crawl
     obot:robotsToken "CloudflareBrowserRenderingCrawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "412"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "427"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "cloudflarebrowserrenderingcrawler" ;
     obot:userAgentExample "CloudflareBrowserRenderingCrawler/1.0" .
@@ -7701,7 +7969,7 @@ obot:agent-ev-crawler
     obot:robotsToken "ev-crawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "413"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "428"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "ev-crawler" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; ev-crawler/1.0; +https://headline.com/web-crawler)" .
@@ -7719,7 +7987,7 @@ obot:agent-oxylabs
     obot:robotsToken "Oxylabs" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "414"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "429"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "oxylabs" .
 
@@ -7736,7 +8004,7 @@ obot:agent-scrapingbee
     obot:robotsToken "ScrapingBee" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "415"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "430"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "scrapingbee" .
 
@@ -7753,7 +8021,7 @@ obot:agent-scrapingant
     obot:robotsToken "ScrapingAnt" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "416"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "431"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "scrapingant" .
 
@@ -7770,7 +8038,7 @@ obot:agent-zyte
     obot:robotsToken "Zyte" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "417"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "432"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "zyte" ;
     obot:userAgentPattern "scrapinghub" .
@@ -7788,7 +8056,7 @@ obot:agent-apify
     obot:robotsToken "Apify" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "418"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "433"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "apify" .
 
@@ -7805,7 +8073,7 @@ obot:agent-crawlbase
     obot:robotsToken "Crawlbase" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "419"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "434"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "crawlbase" .
 
@@ -7822,7 +8090,7 @@ obot:agent-webscrapingapi
     obot:robotsToken "WebScrapingAPI" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "420"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "435"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "webscrapingapi" .
 
@@ -7839,7 +8107,7 @@ obot:agent-firecrawl
     obot:robotsToken "FirecrawlAgent" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "421"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "436"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "firecrawlagent" .
 
@@ -7856,7 +8124,7 @@ obot:agent-crawlspace
     obot:robotsToken "Crawlspace" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "422"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "437"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "crawlspace" .
 
@@ -7873,7 +8141,7 @@ obot:agent-imagesiftbot
     obot:robotsToken "ImagesiftBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "423"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "438"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "imagesiftbot" .
 
@@ -7890,7 +8158,7 @@ obot:agent-dataprovider
     obot:robotsToken "Dataprovider.com" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "424"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "439"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "dataprovider.com" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; Dataprovider.com)" .
@@ -7908,7 +8176,7 @@ obot:agent-mixrankbot
     obot:robotsToken "MixrankBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "425"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "440"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "mixrankbot" .
 
@@ -7925,7 +8193,7 @@ obot:agent-domaincrawler
     obot:robotsToken "DomainCrawler" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "426"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "441"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "domaincrawler" .
 
@@ -7941,7 +8209,7 @@ obot:agent-linkfluence
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "427"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "442"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "linkfluence" .
 
@@ -7957,7 +8225,7 @@ obot:agent-ubermetrics
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "428"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "443"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "ubermetrics-technologies.com" ;
     obot:userAgentPattern "um-ln/" .
@@ -7975,7 +8243,7 @@ obot:agent-mediatoolkitbot
     obot:robotsToken "Mediatoolkitbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "429"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "444"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "mediatoolkitbot" .
 
@@ -7991,7 +8259,7 @@ obot:agent-infegy
     obot:trigger obot:trigger-autonomous ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "430"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "445"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "collection@infegy.com" .
 
@@ -8008,7 +8276,7 @@ obot:agent-storygizebot
     obot:robotsToken "StorygizeBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "431"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "446"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "storygizebot" .
 
@@ -8025,7 +8293,7 @@ obot:agent-aihitbot
     obot:robotsToken "aiHitBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "432"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "447"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "aihitbot" .
 
@@ -8042,7 +8310,7 @@ obot:agent-turnitinbot
     obot:robotsToken "TurnitinBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "433"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "448"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "turnitin" .
 
@@ -8059,7 +8327,7 @@ obot:agent-primalbot
     obot:robotsToken "Primalbot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "434"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "449"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "primalbot" .
 
@@ -8075,7 +8343,7 @@ obot:agent-gluten-free-crawler
     obot:robotsToken "Gluten Free Crawler" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "435"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "450"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "gluten free crawler" .
 
@@ -8092,7 +8360,7 @@ obot:agent-linkup-user
     obot:robotsToken "Linkup-User" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "436"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "451"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "linkup-user" .
 
@@ -8108,7 +8376,7 @@ obot:agent-harkbot
     obot:robotsToken "HarkBot" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-12-01" ;
-    obot:matchPriority "437"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "452"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "harkbot" ;
     obot:userAgentExample "HarkBot/1.0" .
@@ -8126,7 +8394,7 @@ obot:agent-andi-user
     obot:robotsToken "Andi-User" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-25" ;
-    obot:matchPriority "438"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "453"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "andi-user" .
 
@@ -8143,7 +8411,7 @@ obot:agent-chatgpt-user
     obot:robotsToken "ChatGPT-User" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "439"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "454"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "chatgpt-user" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot" ;
@@ -8169,7 +8437,7 @@ obot:agent-perplexity-user
     obot:robotsToken "Perplexity-User" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-09-23" ;
-    obot:matchPriority "440"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "455"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:userAgentPattern "perplexity-user" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)" ;
@@ -8196,7 +8464,7 @@ obot:agent-mistralai-user
     obot:robotsToken "MistralAI-User" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-09-23" ;
-    obot:matchPriority "441"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "456"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "mistralai-user" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)" .
@@ -8214,7 +8482,7 @@ obot:agent-exauser
     obot:robotsToken "ExaUser" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-09" ;
-    obot:matchPriority "442"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "457"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://exauser.crawler.exa.ai"^^xsd:anyURI ;
     obot:userAgentPattern "exauser" ;
@@ -8235,7 +8503,7 @@ obot:agent-shap-user
     obot:robotsToken "Shap-User" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-09" ;
-    obot:matchPriority "443"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "458"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "true"^^xsd:boolean ;
     obot:signatureDirectory "https://shap-user.parallel.ai"^^xsd:anyURI ;
     obot:userAgentPattern "shap-user" ;
@@ -8255,7 +8523,7 @@ obot:agent-meta-externalfetcher
     obot:robotsToken "Meta-ExternalFetcher" ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-09-23" ;
-    obot:matchPriority "444"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "459"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "meta-externalfetcher" ;
     obot:userAgentExample "meta-externalfetcher/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)" .
@@ -8273,7 +8541,7 @@ obot:agent-gemini-deep-research
     obot:robotsToken "Gemini-Deep-Research" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "445"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "460"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "gemini-deep-research" ;
     obot:userAgentExample "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Gemini-Deep-Research; +https://gemini.google/overview/deep-research/) Chrome/135.0.0.0 Safari/537.36" .
@@ -8291,7 +8559,7 @@ obot:agent-copilot
     obot:robotsToken "Copilot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "446"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "461"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "copilot" .
 
@@ -8308,7 +8576,7 @@ obot:agent-cortana
     obot:robotsToken "Cortana" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "447"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "462"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "cortana" .
 
@@ -8325,7 +8593,7 @@ obot:agent-siri
     obot:robotsToken "Siri" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-01-13" ;
-    obot:matchPriority "448"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "463"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "siri" .
 
@@ -8342,7 +8610,7 @@ obot:agent-kimi-user
     obot:robotsToken "Kimi-User" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "449"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "464"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "kimi-user" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; Kimi-User/1.0; +https://www.kimi.com/policies/kimi-crawlers)" .
@@ -8360,7 +8628,7 @@ obot:agent-keenable-user
     obot:robotsToken "Keenable-User" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "450"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "465"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "keenable-user" .
 
@@ -8377,7 +8645,7 @@ obot:agent-elevenlabsbot
     obot:robotsToken "ElevenlabsBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "451"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "466"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "elevenlabsbot" ;
     obot:userAgentExample "Mozilla/5.0 (compatible; ElevenlabsBot/1.0; +https://elevenlabs.io/docs/bots)" .
@@ -8395,7 +8663,7 @@ obot:agent-klaviyoaibot
     obot:robotsToken "KlaviyoAIBot" ;
     obot:respectsRobots "true"^^xsd:boolean ;
     obot:addedOn "2026-11-11" ;
-    obot:matchPriority "452"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "467"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "klaviyoaibot" ;
     obot:userAgentExample "KlaviyoAIBot/1.0 (+https://help.klaviyo.com/hc/en-us/articles/40496146232219)" .
@@ -8412,7 +8680,7 @@ obot:agent-google-notebooklm
     obot:trigger obot:trigger-user ;
     obot:respectsRobots "false"^^xsd:boolean ;
     obot:addedOn "2026-11-27" ;
-    obot:matchPriority "453"^^xsd:nonNegativeInteger ;
+    obot:matchPriority "468"^^xsd:nonNegativeInteger ;
     obot:hasPublishedVerification "false"^^xsd:boolean ;
     obot:userAgentPattern "google-notebooklm" ;
     obot:userAgentPattern "google-gemininotebook" ;

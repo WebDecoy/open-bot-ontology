@@ -4,11 +4,11 @@ title: "Open Bot Ontology"
 type: dataset
 authors:
   - name: "WebDecoy LLC"
-version: "0.3.0"
-date-released: "2026-12-03"
+version: "0.4.0"
+date-released: "2026-12-06"
 license: CC-BY-4.0
 repository: https://github.com/WebDecoy/open-bot-ontology
-repository-artifact: https://github.com/WebDecoy/open-bot-ontology/releases/tag/v0.3.0
+repository-artifact: https://github.com/WebDecoy/open-bot-ontology/releases/tag/v0.4.0
 abstract: >-
   A registry and OWL 2 DL ontology of web crawlers, AI agents, and HTTP tools.
   It describes operators, request triggers, User-Agent patterns, and published

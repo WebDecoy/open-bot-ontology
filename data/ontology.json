@@ -1087,6 +1087,50 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "freeserpaibot",
+      "name": "FreeSerpAIBot",
+      "operator": "FreeSerp",
+      "description": "Builds the index behind FreeSerp, a free web search API for AI agents. It publishes no crawler page",
+      "docsUrl": "https://freeserp.ai",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "FreeSerpAIBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "freeserpaibot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; FreeSerpAIBot/1.0; +https://freeserp.ai)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "aiwebindex",
+      "name": "AIWebIndex",
+      "operator": "Lyrenth",
+      "description": "Builds Lyrenth's AI-readable web index for agents. It says it does not train models",
+      "docsUrl": "https://lyrenth.com/bot",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "AIWebIndex",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "aiwebindex/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "AIWebIndex/2.0 (+https://lyrenth.com/bot; AI-readable web index)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "dulenobot",
       "name": "dulenobot",
       "operator": "duleno",
@@ -2818,6 +2862,28 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "toweyabot",
+      "name": "ToweyaBot",
+      "operator": "Toweya",
+      "description": "Research prototype that checks whether a site offers a search URL (OpenSearch) a search engine could query",
+      "docsUrl": "https://toweya.net/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ToweyaBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "toweyabot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ToweyaBot/0.1 (+https://toweya.net/bot)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "bertinabot",
       "name": "BertinaBot",
       "operator": "Bertina",
@@ -3893,6 +3959,28 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "geotrus",
+      "name": "GEOTrus",
+      "operator": "GEOTrus",
+      "description": "Checks sites against SEO and AI search (GEO) best practices. It sends a Chrome User-Agent that names GEOTrus",
+      "docsUrl": "https://geotrus.com/about",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "GEOTrus",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "geotrus/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 GEOTrus/1.0 (+https://geotrus.com/about)"
+      ],
+      "addedOn": "2026-12-12"
     },
     {
       "id": "buck",
@@ -6052,6 +6140,28 @@
       "addedOn": "2026-01-13"
     },
     {
+      "id": "intelx-bot",
+      "name": "Intelligence X",
+      "operator": "Intelligence X",
+      "description": "Crawler for Intelligence X, a search engine and archive of the public web, leaked data and darknet sites",
+      "docsUrl": "https://intelx.io",
+      "category": "archiver",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "intelx.io_bot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "intelx.io_bot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; intelx.io_bot +https://intelx.io)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
       "id": "bnf-bot",
       "name": "BnF",
       "operator": "Bibliothèque nationale de France",
@@ -6189,6 +6299,50 @@
       },
       "examples": [],
       "addedOn": "2026-01-13"
+    },
+    {
+      "id": "leikibot",
+      "name": "Leikibot",
+      "operator": "DoubleVerify",
+      "description": "Reads page content for DoubleVerify's ad verification and brand safety checks",
+      "docsUrl": "http://www.leiki.com",
+      "category": "fetcher",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Leikibot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "leikibot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (Windows NT 6.3;compatible; Leikibot/1.0; +http://www.leiki.com)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "peer39-crawler",
+      "name": "Peer39",
+      "operator": "Peer39",
+      "description": "Classifies page context and suitability for Peer39's ad targeting",
+      "docsUrl": "https://www.peer39.com/crawler-notice",
+      "category": "fetcher",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "peer39_crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "peer39_crawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "peer39_crawler/1.0"
+      ],
+      "addedOn": "2026-12-12"
     },
     {
       "id": "qcbot",
@@ -8563,6 +8717,138 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "boternitybot",
+      "name": "BOTERNITYBot",
+      "operator": "BOTERNITY",
+      "description": "Finds llms.txt files, MCP manifests and A2A agent cards for BOTERNITY's agent indexes",
+      "docsUrl": "https://boternity.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "BOTERNITYBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "boternitybot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; BOTERNITYBot/1.0; +https://boternity.com/bot)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "agentcensus-crawler",
+      "name": "agentcensus-crawler",
+      "operator": "agentcensus",
+      "description": "Finds public AI agents through the files sites publish, DNS records and agent endpoints, for agentcensus",
+      "docsUrl": "https://agentcensus.io/crawler",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "agentcensus-crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "agentcensus-crawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "agentcensus-crawler/1.0 (+https://agentcensus.io/crawler)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "speroll-adstxt-crawler",
+      "name": "Speroll-AdsTxt-Crawler",
+      "operator": "Speroll",
+      "description": "Reads the ads.txt, app-ads.txt and sellers.json files that ad sellers publish, for Speroll",
+      "docsUrl": "https://crawler.speroll.com/crawler",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Speroll-AdsTxt-Crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "speroll-adstxt-crawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Speroll-AdsTxt-Crawler/1.0 (+https://crawler.speroll.com/crawler)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "domainmetadatabot",
+      "name": "DomainMetaDataBot",
+      "operator": "DomainMetaData",
+      "description": "Records each domain's technologies, language and topic for DomainMetaData's domain database",
+      "docsUrl": "https://domainmetadata.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "DomainMetaDataBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "domainmetadatabot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "DomainMetaDataBot/1.0 (+https://domainmetadata.com/bot)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "webatlabot",
+      "name": "webatlabot",
+      "operator": "webatla",
+      "description": "Records which technologies websites run, for webatla's domain datasets",
+      "docsUrl": "https://webatla.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "webatlabot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "webatlabot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; webatlabot/1.0; +https://webatla.com/bot; abuse@webatla.com)"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "astraciabot",
+      "name": "AstraciaBot",
+      "operator": "Astracia",
+      "description": "Reads startup websites to keep Astracia's startup directory up to date",
+      "docsUrl": "https://astracia.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "AstraciaBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "astraciabot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "AstraciaBot/1.0 (+https://astracia.com/bot)"
+      ],
+      "addedOn": "2026-12-12"
     },
     {
       "id": "kaupr",

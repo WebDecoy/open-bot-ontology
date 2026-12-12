@@ -1,5 +1,16 @@
 # Changelog
 
+## OWL v0.5.0 (2026-12-12)
+
+13 agents added, for 482 in total. No existing entry changed.
+
+- **AI search:** FreeSerpAIBot, AIWebIndex (Lyrenth).
+- **Search:** ToweyaBot, an OpenSearch research prototype.
+- **SEO:** GEOTrus.
+- **Archivers:** Intelligence X.
+- **Fetchers:** Leikibot (DoubleVerify), Peer39.
+- **Commercial:** BOTERNITYBot, agentcensus-crawler, Speroll-AdsTxt-Crawler, DomainMetaDataBot, webatlabot, AstraciaBot.
+
 ## OWL v0.4.0 (2026-12-06)
 
 15 agents added, for 469 in total. No existing entry changed.

@@ -1,5 +1,16 @@
 # Changelog
 
+## OWL v0.6.0 (2026-12-18)
+
+13 agents added, for 495 in total. No existing entry changed.
+
+- **Training:** MirendilBot (Mirendil Research).
+- **Search:** NewsHuntBot, a news search service.
+- **SEO:** HaloBot (HaloScan), ListicleMarketBot.
+- **Security scanners:** TLDWPTechBot, which records WordPress versions, plugins and themes.
+- **Fetchers:** DVbot (DoubleVerify).
+- **Commercial:** SourceIP-Sweep, Taktikal-Scanner, HuggerHustleBot, wwwdata-bot, SeeTheStackBot, AgentNativeBot, GrapescaleBot.
+
 ## OWL v0.5.0 (2026-12-12)
 
 13 agents added, for 482 in total. No existing entry changed.

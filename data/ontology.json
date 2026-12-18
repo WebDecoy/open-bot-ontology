@@ -1087,6 +1087,28 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "mirendilbot",
+      "name": "MirendilBot",
+      "operator": "Mirendil Research",
+      "description": "Collects public pages for scientific research and for curating open-web pretraining corpora. It signs requests and publishes its IP addresses",
+      "docsUrl": "https://crawler.mirendil.dev/bot",
+      "category": "training_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "MirendilBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "mirendilbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "MirendilBot/1.0 (+https://crawler.mirendil.dev/bot)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
       "id": "freeserpaibot",
       "name": "FreeSerpAIBot",
       "operator": "FreeSerp",
@@ -2884,6 +2906,28 @@
       "addedOn": "2026-12-12"
     },
     {
+      "id": "newshuntbot",
+      "name": "NewsHuntBot",
+      "operator": "NewsHunt",
+      "description": "Reads feeds, sitemaps and article pages for NewsHunt, a news search service that shows headlines and summaries linked to publishers. It signs requests with Web Bot Auth",
+      "docsUrl": "https://newshunt.io/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "NewsHuntBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "newshuntbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "NewsHuntBot/0.1 (+https://newshunt.io/bot)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
       "id": "bertinabot",
       "name": "BertinaBot",
       "operator": "Bertina",
@@ -3983,6 +4027,50 @@
       "addedOn": "2026-12-12"
     },
     {
+      "id": "halobot",
+      "name": "HaloBot",
+      "operator": "HaloScan",
+      "description": "Finds links, technical tags and site technologies for HaloScan's backlink and domain database",
+      "docsUrl": "https://www.haloscan.com/en/crawler-haloscan",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "HaloBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "halobot/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; HaloBot/1.0; +https://halomelette.com/)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "listiclemarketbot",
+      "name": "ListicleMarketBot",
+      "operator": "ListicleMarket",
+      "description": "Crawler for ListicleMarket, a marketplace for placing products in the listicles AI assistants cite",
+      "docsUrl": "https://listiclemarket.com/bot",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ListicleMarketBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "listiclemarketbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ListicleMarketBot/1.0 (+https://listiclemarket.com/bot)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
       "id": "buck",
       "name": "Buck",
       "operator": "Hypefactors",
@@ -4958,6 +5046,28 @@
         "TLDWPBot/1.0 (+https://tldwp.com/about.php)"
       ],
       "addedOn": "2026-12-03"
+    },
+    {
+      "id": "tldwptechbot",
+      "name": "TLDWPTechBot",
+      "operator": "TLDWP",
+      "description": "Reads a site's robots.txt and homepage to record its WordPress version, plugins, theme and headers, for TLDWP's WordPress domain dataset",
+      "docsUrl": "https://tldwp.com/about.php",
+      "category": "security_scanner",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "TLDWPTechBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "tldwptechbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "TLDWPTechBot/1.0 (+https://tldwp.com/about.php)"
+      ],
+      "addedOn": "2026-12-17"
     },
     {
       "id": "bitsightbot",
@@ -6321,6 +6431,28 @@
         "Mozilla/5.0 (Windows NT 6.3;compatible; Leikibot/1.0; +http://www.leiki.com)"
       ],
       "addedOn": "2026-12-12"
+    },
+    {
+      "id": "dvbot",
+      "name": "DVbot",
+      "operator": "DoubleVerify",
+      "description": "Reads pages for DoubleVerify's ad verification and brand safety checks",
+      "docsUrl": "http://www.doubleverify.com",
+      "category": "fetcher",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "DVbot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "dvbot/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (Windows NT 6.3;compatible; DVbot/1.0; +http://www.doubleverify.com)"
+      ],
+      "addedOn": "2026-12-17"
     },
     {
       "id": "peer39-crawler",
@@ -8849,6 +8981,160 @@
         "AstraciaBot/1.0 (+https://astracia.com/bot)"
       ],
       "addedOn": "2026-12-12"
+    },
+    {
+      "id": "sourceip-sweep",
+      "name": "SourceIP-Sweep",
+      "operator": "SourceIP Intelligence",
+      "description": "Collects the IP address lists and geofeeds that sites publish, for SourceIP's IP datasets",
+      "docsUrl": "https://sourceip.io/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "sourceip-sweep",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "sourceip-sweep"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "SourceIP-Sweep/1.0 (+https://sourceip.io/bot)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "taktikal-scanner",
+      "name": "Taktikal-Scanner",
+      "operator": "Fast-TV",
+      "description": "Reads the ads.txt and app-ads.txt files that ad sellers publish, for Taktikal's ad supply chain data",
+      "docsUrl": "https://taktikal.next.fasttvltd.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Taktikal",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "taktikal-scanner"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; Taktikal-Scanner/5.0; +https://taktikal.next.fasttvltd.com/bot)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "huggerhustlebot",
+      "name": "HuggerHustleBot",
+      "operator": "Opscom",
+      "description": "Saves business descriptions and published contact details from public business websites, for HuggerHustle",
+      "docsUrl": "https://huggerhustle.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "HuggerHustleBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "huggerhustlebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "HuggerHustleBot/1.0 (+https://huggerhustle.com/bot)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "wwwdata-bot",
+      "name": "wwwdata-bot",
+      "operator": "wwwdata",
+      "description": "Records which technologies websites run, for wwwdata's technology database. It says it does not train models",
+      "docsUrl": "https://wwwdata.co/bot/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "wwwdata-bot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "wwwdata-bot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "wwwwdata/1.0 (wwwdata-bot; https://wwwdata.co/bot/)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "seethestackbot",
+      "name": "SeeTheStackBot",
+      "operator": "SeeTheStack",
+      "description": "Records which technologies websites run, from homepages, well-known files and DNS records, for SeeTheStack",
+      "docsUrl": "https://seethestack.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SeeTheStackBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "seethestackbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; SeeTheStackBot/0.1; +https://seethestack.com/bot)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "agentnativebot",
+      "name": "AgentNativeBot",
+      "operator": "AgentNativeCo",
+      "description": "Maps public MCP servers and A2A agents, and reads news feeds and sitemaps, for AgentNativeCo's indexes",
+      "docsUrl": "https://crawler.agentnativeco.ai/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "AgentNativeBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "agentnativebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; AgentNativeBot/1.0; +https://crawler.agentnativeco.ai/)"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "grapescalebot",
+      "name": "GrapescaleBot",
+      "operator": "Vent Neuf",
+      "description": "Reads company websites to build Grapescale's B2B company database. It signs requests with Web Bot Auth",
+      "docsUrl": "https://beta.grapescale.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "GrapescaleBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "grapescalebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; GrapescaleBot/1.0; +https://beta.grapescale.com/bot)"
+      ],
+      "addedOn": "2026-12-17"
     },
     {
       "id": "kaupr",

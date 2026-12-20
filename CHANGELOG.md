@@ -1,5 +1,14 @@
 # Changelog
 
+## OWL v0.7.0 (2026-12-20)
+
+7 agents added, for 502 in total. No existing entry changed.
+
+- **AI search:** QueritBot and Querit-SearchBot (Querit).
+- **Search:** KyprosaBot, which signs its requests with Web Bot Auth.
+- **Security scanners:** ForestEngine.
+- **Commercial:** ChattinglyBot, BizDirectoryBot, SoftwareCompanyGraphBot.
+
 ## OWL v0.6.0 (2026-12-18)
 
 13 agents added, for 495 in total. No existing entry changed.

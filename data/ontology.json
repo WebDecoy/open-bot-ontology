@@ -1131,6 +1131,50 @@
       "addedOn": "2026-12-12"
     },
     {
+      "id": "queritbot",
+      "name": "QueritBot",
+      "operator": "Querit",
+      "description": "Crawler from Querit, which sells a web search API for AI applications. Its bot page does not resolve",
+      "docsUrl": "https://www.querit.ai",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "QueritBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "queritbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; QueritBot/1.0; +https://www.querit.ai/bot)"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "querit-searchbot",
+      "name": "Querit-SearchBot",
+      "operator": "Querit",
+      "description": "Builds the index behind Querit's web search API for AI applications. It publishes no crawler page",
+      "docsUrl": "https://www.querit.ai",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Querit-SearchBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "querit-searchbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; Querit-SearchBot/1.0; +https://www.querit.ai)"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
       "id": "aiwebindex",
       "name": "AIWebIndex",
       "operator": "Lyrenth",
@@ -2904,6 +2948,28 @@
         "ToweyaBot/0.1 (+https://toweya.net/bot)"
       ],
       "addedOn": "2026-12-12"
+    },
+    {
+      "id": "kyprosabot",
+      "name": "KyprosaBot",
+      "operator": "Kyprosa",
+      "description": "Fetches public pages to build and refresh the Kyprosa search index, one request at a time. It signs requests with Web Bot Auth",
+      "docsUrl": "https://crawl.kyprosa.com",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "KyprosaBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "kyprosabot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; KyprosaBot/1.0; +https://crawl.kyprosa.com)"
+      ],
+      "addedOn": "2026-12-20"
     },
     {
       "id": "newshuntbot",
@@ -5068,6 +5134,27 @@
         "TLDWPTechBot/1.0 (+https://tldwp.com/about.php)"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "forestengine",
+      "name": "ForestEngine",
+      "operator": "Forest",
+      "description": "Internet scanner behind Forest. It checks a fixed set of ports and records banners, TLS certificates and home pages, without following links. It sends a Chrome User-Agent that names ForestEngine",
+      "docsUrl": "https://forestengine.net/",
+      "category": "security_scanner",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "forestengine/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 ForestEngine/1.0 (+https://forestengine.net/#opt-out)"
+      ],
+      "addedOn": "2026-12-20"
     },
     {
       "id": "bitsightbot",
@@ -9135,6 +9222,72 @@
         "Mozilla/5.0 (compatible; GrapescaleBot/1.0; +https://beta.grapescale.com/bot)"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "chattinglybot",
+      "name": "ChattinglyBot",
+      "operator": "Chattingly",
+      "description": "Crawls public business websites, including published contact details, for Chattingly's company search and B2B data",
+      "docsUrl": "https://chattingly.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ChattinglyBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "chattinglybot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ChattinglyBot/1.0 (+https://chattingly.com/bot)"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "bizdirectorybot",
+      "name": "BizDirectoryBot",
+      "operator": "TheGuestBooking",
+      "description": "Reads public business websites for contact details, for a B2B business directory. Its bot page names no company",
+      "docsUrl": "https://sender.theguestbooking.co/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "BizDirectoryBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "bizdirectorybot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "BizDirectoryBot/1.0 (+https://sender.theguestbooking.co/bot)"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "softwarecompanygraphbot",
+      "name": "SoftwareCompanyGraphBot",
+      "operator": "Pendnt",
+      "description": "Reads public app-marketplace listings (Shopify, HubSpot, Atlassian and others) about once a day to track their pricing, versions and reviews",
+      "docsUrl": "https://company-graph-crawler.arkade523.workers.dev/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SoftwareCompanyGraphBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "softwarecompanygraphbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "SoftwareCompanyGraphBot/0.1 (+https://company-graph-crawler.arkade523.workers.dev/bot)"
+      ],
+      "addedOn": "2026-12-20"
     },
     {
       "id": "kaupr",

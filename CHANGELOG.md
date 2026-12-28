@@ -1,5 +1,15 @@
 # Changelog
 
+## OWL v0.8.0 (2026-12-27)
+
+18 agents added, for 520 in total. No existing entry changed.
+
+- **AI search:** ContextDevBot (Context.dev) and SitemappedBot.
+- **Search:** CartographerBot, which signs its requests with Web Bot Auth.
+- **SEO:** MapTheNetBot, PromoPilotBot, arosisbot, GralusBot, HonestWriterBot.
+- **Archivers:** ArchiveBot (Archive Team).
+- **Commercial:** IntentBeamBot, SellsForBot, CompanyDirectoryBot (Warmerly), UmbonoBot, WebWatchBot, LADEGO-ContactLookup, PulseGate-Indexer, ZondexBot, SprosLeadBot.
+
 ## OWL v0.7.0 (2026-12-20)
 
 7 agents added, for 502 in total. No existing entry changed.

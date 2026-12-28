@@ -2286,6 +2286,50 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "contextdevbot",
+      "name": "ContextDevBot",
+      "operator": "Context.dev",
+      "description": "Crawler from Context.dev, which sells a web search and scraping API for AI agents. It says it does not use pages to train models. Customer requests can carry the same name",
+      "docsUrl": "https://docs.context.dev/bot",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ContextDevBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "contextdevbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ContextDevBot/1.0 (+https://context.dev)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "sitemappedbot",
+      "name": "SitemappedBot",
+      "operator": "Sitemapped",
+      "description": "Builds Sitemapped's index of websites, which AI agents use to decide which sites to read. It records what a site covers, not copies of its pages",
+      "docsUrl": "https://sitemapped.app/bot",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SitemappedBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "sitemappedbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "SitemappedBot/0.1.0 (+https://sitemapped.app/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
       "id": "devin",
       "name": "Devin",
       "operator": "Cognition",
@@ -4071,6 +4115,28 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "cartographerbot",
+      "name": "CartographerBot",
+      "operator": "Cartographer",
+      "description": "Indexes public web pages for Cartographer search. It signs requests with Web Bot Auth",
+      "docsUrl": "https://cartographer.so/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "CartographerBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "cartographerbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; CartographerBot/1.0; +https://cartographer.so/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
       "id": "geotrus",
       "name": "GEOTrus",
       "operator": "GEOTrus",
@@ -5048,6 +5114,116 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "mapthenetbot",
+      "name": "MapTheNetBot",
+      "operator": "MapTheNet",
+      "description": "Records which domains link to each other, for MapTheNet's map and domain rankings. It signs requests with Web Bot Auth",
+      "docsUrl": "https://www.mapthenet.org/bot",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "MapTheNetBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "mapthenetbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "MapTheNetBot/1.0 (+https://www.mapthenet.org/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "promopilotbot",
+      "name": "PromoPilotBot",
+      "operator": "PromoPilot",
+      "description": "Builds a public link graph for PromoPilot, an SEO platform, from home pages and the links on them",
+      "docsUrl": "https://promopilot.link/bot",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "PromoPilotBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "promopilotbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; PromoPilotBot/1.0; +https://promopilot.link/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "arosisbot",
+      "name": "arosisbot",
+      "operator": "arosis",
+      "description": "Reads the pages AI assistants cite about local businesses, for arosis's AI visibility reports",
+      "docsUrl": "https://arosis.ai/bot",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "arosisbot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "arosisbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; arosisbot/1.0; +https://arosis.ai/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "gralusbot",
+      "name": "GralusBot",
+      "operator": "Gralus",
+      "description": "Checks Gralus customers' websites for SEO problems, and reads pages that link to them or that rank in search",
+      "docsUrl": "https://gralus.com/bot",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "GralusBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "gralusbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "GralusBot/0.1 (+https://gralus.com/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "honestwriterbot",
+      "name": "HonestWriterBot",
+      "operator": "Mokka Labs",
+      "description": "Reads single pages that AI assistants cite, as sources for the articles HonestWriter writes. It says checks its users start do not yet consult robots.txt",
+      "docsUrl": "https://honestwriter.ai/bot",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "HonestWriterBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "honestwriterbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; HonestWriterBot/1.0; +https://honestwriter.ai/bot)"
+      ],
+      "addedOn": "2026-12-27"
     },
     {
       "id": "iisec",
@@ -6496,6 +6672,28 @@
       },
       "examples": [],
       "addedOn": "2026-01-13"
+    },
+    {
+      "id": "archiveteam-archivebot",
+      "name": "ArchiveBot",
+      "operator": "Archive Team",
+      "description": "Archives whole websites that Archive Team volunteers submit. It reads robots.txt to find links but does not follow its rules",
+      "docsUrl": "https://wiki.archiveteam.org/index.php/ArchiveBot",
+      "category": "archiver",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ArchiveBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "archiveteam archivebot/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ArchiveTeam ArchiveBot/20260908.cff95a8 (wpull 2.0.3) and not Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36"
+      ],
+      "addedOn": "2026-12-27"
     },
     {
       "id": "leikibot",
@@ -10381,6 +10579,204 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "intentbeambot",
+      "name": "IntentBeamBot",
+      "operator": "Go Ignite",
+      "description": "Reads a company's home, about, contact and team pages for IntentBeam",
+      "docsUrl": "https://intentbeam.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "IntentBeamBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "intentbeambot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; IntentBeamBot/1.0; +https://intentbeam.com/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "sellsforbot",
+      "name": "SellsForBot",
+      "operator": "SellsFor",
+      "description": "Reads a few public pages of company websites to describe what each company makes or sells, for SellsFor",
+      "docsUrl": "https://bot.sellsfor.app",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SellsForBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "sellsforbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "SellsForBot/1.0 (+https://bot.sellsfor.app; contact@sellsfor.app)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "companydirectorybot",
+      "name": "CompanyDirectoryBot",
+      "operator": "Warmerly",
+      "description": "Warmerly's crawler, which reads public business websites for its company directory. Its bot page calls it WarmerlyBot",
+      "docsUrl": "https://warmerly.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "CompanyDirectoryBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        " companydirectorybot/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; CompanyDirectoryBot/0.2; +https://warmerly.com/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "umbonobot",
+      "name": "UmbonoBot",
+      "operator": "Umbono",
+      "description": "Reads a small number of pages from online stores to build Umbono's store directory and track how stores change",
+      "docsUrl": "https://umbono.io/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "UmbonoBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "umbonobot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "UmbonoBot/0.1 (+https://umbono.io/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "webwatchbot",
+      "name": "WebWatchBot",
+      "operator": "WebWatch.buzz",
+      "description": "Finds new websites from Certificate Transparency logs, then reads their home page and published business contact details for WebWatch.buzz",
+      "docsUrl": "https://webwatch.buzz/crawler",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "WebWatchBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "webwatchbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "WebWatchBot/0.1 (+https://webwatch.buzz/crawler)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "ladego-contactlookup",
+      "name": "LADEGO-ContactLookup",
+      "operator": "LADEGO",
+      "description": "Reads company websites, including published contact details, so exporters can find business buyers on LADEGO",
+      "docsUrl": "https://ladego.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "LADEGO-ContactLookup",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "ladego-contactlookup"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; LADEGO-ContactLookup/1.0; +https://ladego.com/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "pulsegate-indexer",
+      "name": "PulseGate-Indexer",
+      "operator": "Dymaxio",
+      "description": "Fetches software projects' home pages and registry entries for PulseGate's public software index",
+      "docsUrl": "https://www.pulsegate.ai/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "PulseGate-Indexer",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "pulsegate-indexer"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "PulseGate-Indexer/1.0 (+https://www.pulsegate.ai/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "zondexbot",
+      "name": "ZondexBot",
+      "operator": "BuildTM",
+      "description": "Records the technology and contact details of websites for Zondex's lead lists and lookup tool",
+      "docsUrl": "https://zondex.io/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ZondexBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "zondexbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ZondexBot/1.0 (+https://zondex.io/bot)"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "sprosleadbot",
+      "name": "SprosLeadBot",
+      "operator": "DropFixer",
+      "description": "Checks home and contact pages to find sites that run Drupal, for a Drupal migration and support service",
+      "docsUrl": "https://dropfixer.com/bot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SprosLeadBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "sprosleadbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "SprosLeadBot/1.0 (+https://drupal.spros.org/bot)"
+      ],
+      "addedOn": "2026-12-27"
     },
     {
       "id": "linkup-user",

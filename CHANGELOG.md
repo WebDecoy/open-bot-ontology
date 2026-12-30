@@ -1,5 +1,16 @@
 # Changelog
 
+## OWL v0.9.0 (2026-12-30)
+
+24 agents added, for 544 in total. All 520 existing entries retain their previous values and relative order.
+
+- **AI search** — OctenSearchBot, HyperfeedBot and ConareBot. Octen publishes a Web Bot Auth key directory.
+- **Search** — KweluxBot, ExperimentalSearchBot (Cachy) and CuteStat.
+- **SEO and marketing** — jiuku-audit, VerpeakAuditBot and AskMarvinOutreachBot.
+- **Security scanners** — Ruhr University Bochum research scanner and FinderBot.
+- **Monitoring** — diderot-bot, ChronicleBot and MCPStationBot.
+- **Commercial** — altDirectoryBot, FortLineAgentShieldDiscovery, PeekSaaS-Bot, SubspaceBot, Reteimprese, TrobarioBot, OpenAgentRankBot, ProvenRadar product update crawler, thejobsapi and nddbot.
+
 ## OWL v0.8.0 (2026-12-27)
 
 18 agents added, for 520 in total. No existing entry changed.

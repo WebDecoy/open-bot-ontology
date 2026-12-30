@@ -2286,6 +2286,75 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "octensearchbot",
+      "name": "OctenSearchBot",
+      "operator": "Octen",
+      "description": "Indexes public pages for Octen's AI search API and signs requests with Web Bot Auth",
+      "docsUrl": "https://crawler.octen.ai/",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "OctenSearchBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "octensearchbot"
+      ],
+      "verification": {
+        "methods": [
+          "web-bot-auth"
+        ],
+        "signatureDirectory": "https://crawler.octen.ai"
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; OctenSearchBot/1.0; +https://crawler.octen.ai/)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "hyperfeedbot",
+      "name": "HyperfeedBot",
+      "operator": "Hyperfeed",
+      "description": "Builds the search index for Hyperfeed's AI search API and fetches individual pages for its Extract API",
+      "docsUrl": "https://hyperfeed.com/bot/",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "HyperfeedBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "hyperfeedbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "HyperfeedBot/1.0 (+https://hyperfeed.com/bot)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "conarebot",
+      "name": "ConareBot",
+      "operator": "Conare",
+      "description": "Builds search indexes for developers and AI agents and syncs websites that Conare customers add as sources",
+      "docsUrl": "https://docs.conare.ai/web",
+      "category": "ai_search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ConareBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "conarebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ConareBot/1.0 (+https://docs.conare.ai/web)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
       "id": "contextdevbot",
       "name": "ContextDevBot",
       "operator": "Context.dev",
@@ -4115,6 +4184,72 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "kweluxbot",
+      "name": "KweluxBot",
+      "operator": "Kwelux",
+      "description": "Indexes public pages for Kwelux search results",
+      "docsUrl": "https://kwelux.com/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "KweluxBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "kweluxbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "KweluxBot/1.0 (+https://kwelux.com/bot)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "cachy-experimentalsearchbot",
+      "name": "ExperimentalSearchBot",
+      "operator": "Cachy",
+      "description": "Indexes public pages for Cachy's search engine. Only requests that name Cachy's crawler page match this entry",
+      "docsUrl": "https://cachy.space/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "ExperimentalSearchBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "+https://cachy.space/bot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; ExperimentalSearchBot/0.1; +https://cachy.space/bot)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "cutestat",
+      "name": "CuteStat",
+      "operator": "CuteStat",
+      "description": "Indexes websites for CuteStat's search results and site reports",
+      "docsUrl": "https://www.cutestat.com/bot",
+      "category": "search_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "CuteStat",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "cutestat (+https://www.cutestat.com/bot)"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "CuteStat (+https://www.cutestat.com/bot)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
       "id": "cartographerbot",
       "name": "CartographerBot",
       "operator": "Cartographer",
@@ -5116,6 +5251,72 @@
       "addedOn": "2026-11-27"
     },
     {
+      "id": "jiuku-audit",
+      "name": "jiuku-audit",
+      "operator": "Jiuku",
+      "description": "Checks sites for Jiuku's website ranking tool",
+      "docsUrl": "https://www.jiuku.com/zh/t/seo-rank/",
+      "category": "seo_crawler",
+      "trigger": "user",
+      "kind": "crawler",
+      "robotsToken": "jiuku-audit",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "jiuku-audit"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; jiuku-audit/1.0; +https://www.jiuku.com/zh/t/seo-rank/)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "verpeakauditbot",
+      "name": "VerpeakAuditBot",
+      "operator": "Verpeak",
+      "description": "Checks whether search engines and AI crawlers can access a site for Verpeak's audit tool",
+      "docsUrl": "https://verpeak.com/tools/ai-bots-checker",
+      "category": "seo_crawler",
+      "trigger": "user",
+      "kind": "crawler",
+      "robotsToken": "VerpeakAuditBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "verpeakauditbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; VerpeakAuditBot/1.0; +https://verpeak.com/tools/ai-bots-checker)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "askmarvinoutreachbot",
+      "name": "AskMarvinOutreachBot",
+      "operator": "ZAP-Hosting",
+      "description": "Identifies itself as an outreach bot and lists ZAP-Hosting's partnerships team as its contact",
+      "docsUrl": "https://zap-hosting.com/",
+      "category": "seo_crawler",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "AskMarvinOutreachBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "askmarvinoutreachbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "AskMarvinOutreachBot/1.0 (+https://zap-hosting.com; partnerships@zap-hosting.com)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
       "id": "mapthenetbot",
       "name": "MapTheNetBot",
       "operator": "MapTheNet",
@@ -5310,6 +5511,49 @@
         "TLDWPTechBot/1.0 (+https://tldwp.com/about.php)"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "rub-nds-scanner",
+      "name": "Ruhr University Bochum research scanner",
+      "operator": "Ruhr University Bochum",
+      "description": "Visits public sites for web and network security studies by the Chair for Network and Data Security. Its browser string includes the study's disclosure host",
+      "docsUrl": "https://disclaimer-scantor-snek.pocs.work/",
+      "category": "security_scanner",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "+https://disclaimer-scantor-snek.pocs.work)"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 (+https://disclaimer-scantor-snek.pocs.work)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "finderbot",
+      "name": "FinderBot",
+      "operator": "Finder",
+      "description": "Checks public AI services and MCP servers for Finder's directory of bug bounty targets",
+      "docsUrl": "https://finder-arrivals.vercel.app/bot",
+      "category": "security_scanner",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "FinderBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "+https://finder-arrivals.vercel.app/bot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; FinderBot/1.0; +https://finder-arrivals.vercel.app/bot)"
+      ],
+      "addedOn": "2026-12-30"
     },
     {
       "id": "forestengine",
@@ -8124,6 +8368,72 @@
       "addedOn": "2026-01-13"
     },
     {
+      "id": "diderot-bot",
+      "name": "diderot-bot",
+      "operator": "Diderot",
+      "description": "Tracks topics for Diderot, which alerts subscribers when something changes",
+      "docsUrl": "https://diderot.app/",
+      "category": "monitoring",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "diderot-bot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "diderot-bot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "diderot-bot/0.1 (+mailto:bot@diderot.app)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "chroniclebot",
+      "name": "ChronicleBot",
+      "operator": "Chronicle",
+      "description": "Watches web pages for changes so Chronicle can email subscribers",
+      "docsUrl": "https://chronicle.fi/",
+      "category": "monitoring",
+      "trigger": "configured",
+      "kind": "crawler",
+      "robotsToken": "ChronicleBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "chroniclebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; ChronicleBot/1.0; +https://chronicle.fi)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "mcpstationbot",
+      "name": "MCPStationBot",
+      "operator": "Protocol Holdings",
+      "description": "Checks remote MCP servers for availability, authentication requirements and changes to their tools for MCP Station",
+      "docsUrl": "https://mcpstation.net/methods.html",
+      "category": "monitoring",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "MCPStationBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "mcpstationbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "MCPStationBot/0.1 (+https://mcpstation.net/methods; report@mcpstation.net)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
       "id": "wellknownbot",
       "name": "WellknownBot",
       "operator": "Wellknown",
@@ -10579,6 +10889,227 @@
       },
       "examples": [],
       "addedOn": "2026-11-27"
+    },
+    {
+      "id": "altdirectorybot",
+      "name": "altDirectoryBot",
+      "operator": "altDirectory",
+      "description": "Collects information on software products for altDirectory's directory of SaaS alternatives",
+      "docsUrl": "https://www.altdirectory.fyi/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "altDirectoryBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "altdirectorybot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; altDirectoryBot/0.1; +https://www.altdirectory.fyi)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "fortlineagentshielddiscovery",
+      "name": "FortLineAgentShieldDiscovery",
+      "operator": "FortLine",
+      "description": "Identifies itself as a crawler researching AI applications for FortLine's directory",
+      "docsUrl": "https://fortline.ai/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "FortLineAgentShieldDiscovery",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "fortlineagentshielddiscovery"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "FortLineAgentShieldDiscovery/1.0 (+https://fortline.ai/bot; AI app directory research; contact: ops@fortline.ai)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "peeksaas-bot",
+      "name": "PeekSaaS-Bot",
+      "operator": "PeekSaaS",
+      "description": "Collects product information for PeekSaaS, which tracks software launches and pricing",
+      "docsUrl": "https://peeksaas.com/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "PeekSaaS-Bot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "peeksaas-bot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "PeekSaaS-Bot/2.0 (+https://peeksaas.com)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "subspacebot",
+      "name": "SubspaceBot",
+      "operator": "Subspace",
+      "description": "Records which technologies websites use and when they adopt or drop a tool",
+      "docsUrl": "https://api.subspace.directory/privacy#subspacebot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "SubspaceBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "subspacebot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; SubspaceBot/1.0; +https://api.subspace.directory/bot)",
+        "Mozilla/5.0 (compatible; SubspaceBot/1.0; +https://subspace.directory)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "reteimprese",
+      "name": "Reteimprese",
+      "operator": "Reteimprese",
+      "description": "Crawler for Reteimprese, an Italian business directory",
+      "docsUrl": "https://www.reteimprese.it/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "Reteimprese",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "reteimprese/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; Reteimprese/3.0; +https://www.reteimprese.it/bot)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "trobariobot",
+      "name": "TrobarioBot",
+      "operator": "Trobario",
+      "description": "Collects public marketplace listings for Trobario's price comparisons",
+      "docsUrl": "https://trobario.com/the-robot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "TrobarioBot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        "trobariobot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; TrobarioBot/1.0; +https://trobario.com)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "openagentrankbot",
+      "name": "OpenAgentRankBot",
+      "operator": "OpenAgentRank",
+      "description": "Finds public AI agents for OpenAgentRank's agent directory and rankings",
+      "docsUrl": "https://openagentrank.com/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "OpenAgentRankBot",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "openagentrankbot"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "OpenAgentRankBot/0.1 (+https://openagentrank.com; opt-out form https://openagentrank.contact-53a.workers.dev/)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "provenradar",
+      "name": "ProvenRadar product update crawler",
+      "operator": "ProvenRadar",
+      "description": "Tracks changes to software products for ProvenRadar's market research service",
+      "docsUrl": "https://provenradar.com/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "provenradar product update crawler"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "ProvenRadar product update crawler (contact: hello@provenradar.com)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "thejobsapi",
+      "name": "thejobsapi",
+      "operator": "The Jobs API",
+      "description": "Collects employer job listings for The Jobs API",
+      "docsUrl": "https://thejobsapi.com/",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "thejobsapi",
+      "respectsRobots": false,
+      "userAgentPatterns": [
+        "thejobsapi/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "thejobsapi/0.1 (+https://thejobsapi.com/bot)"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "nddbot",
+      "name": "nddbot",
+      "operator": "Misaw",
+      "description": "Checks whether websites are online and which technologies their home pages use",
+      "docsUrl": "https://misaw.cc/en/robot",
+      "category": "commercial_scraper",
+      "trigger": "autonomous",
+      "kind": "crawler",
+      "robotsToken": "nddbot",
+      "respectsRobots": true,
+      "userAgentPatterns": [
+        " nddbot/"
+      ],
+      "verification": {
+        "methods": []
+      },
+      "examples": [
+        "Mozilla/5.0 (compatible; nddbot/0.1.0; +https://misaw.cc)",
+        "Mozilla/5.0 (compatible; nddbot/0.1.0; +https://misaw.cc/robot)"
+      ],
+      "addedOn": "2026-12-30"
     },
     {
       "id": "intentbeambot",
